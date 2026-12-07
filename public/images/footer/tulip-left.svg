@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="140" viewBox="0 0 60 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Tulip">
+<path id="Stem" d="M30 40C33 76 27 103 30 130" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1A1714"/>
+<path id="Leaf" d="M30 122.8C6 108.8 2 78.8 10 58.8C20 78.8 28 96.8 30 122.8Z" fill="#8FB375" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1A1714"/>
+<path id="Bloom" d="M10 12C9 34 17 46 30 46C43 46 51 34 50 12L40 24L30 4L20 24L10 12Z" fill="#F7A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1A1714"/>
+<path id="Petal lines" d="M22 25C25 34 28 40 30 46C32 40 35 34 38 25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1A1714"/>
+</g>
+</svg>

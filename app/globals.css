@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+
+:root {
+  --color-bg-page: #f6f2ec;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #efe9e0;
+  --color-bg-inverse: #1a1714;
+  --color-bg-accent-strong: #c2363c;
+  --color-border-strong: #8a847d;
+  --color-border-focus: #c2363c;
+  --color-text-primary: #1a1714;
+  --color-text-inverse: #ffffff;
+  --background: var(--color-bg-page);
+  --foreground: var(--color-text-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+}
+
+html:not([data-intro='done']) [data-hero-animate] {
+  opacity: 0;
+}
+
+[data-works-shell][data-packed='true'] [data-works-board] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  background: #f6f2ec;
+  padding: 0 max(20px, calc((100% - 1280px) / 2)) 40px;
+}
+
+[data-works-shell][data-packed='true'] [data-works-row],
+[data-works-shell][data-packed='true'] [data-works-grid] {
+  display: contents;
+}
+
+@media (min-width: 1024px) {
+  [data-works-shell][data-packed='true'] [data-works-board] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+    row-gap: 64px;
+    padding: 56px max(80px, calc((100% - 1280px) / 2)) 0;
+  }
+}
+
+html:not([data-intro='done']) [data-header-logo] {
+  opacity: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
+}
+
+.btn-fill {
+  background-size: 200% 100%;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  transition:
+    background-position 1s,
+    color 1s,
+    border-color 1s,
+    box-shadow 1s;
+}
+
+.btn-fill-primary {
+  color: #fff;
+  border: none;
+  background-image: linear-gradient(to right, #1a1714 50%, #f6f2ec 50%);
+  box-shadow: inset 0 0 0 1px transparent;
+}
+
+.btn-fill-primary:hover {
+  background-position: -100% 0;
+  color: #1a1714;
+  box-shadow: inset 0 0 0 1px #1a1714;
+}
+
+.btn-fill-secondary {
+  color: #1a1714;
+  border: 1.5px solid #8a847d;
+  background-image: linear-gradient(to right, #fff 50%, #1a1714 50%);
+}
+
+.btn-fill-secondary:hover {
+  background-position: -100% 0;
+  color: #1a1714;
+  border-color: #fff;
+}
+
+.btn-fill.footer-btn {
+  line-height: 22px;
+}
+
+.btn-fill-secondary.footer-btn {
+  border-width: 1.5px;
+  border-color: #1a1714;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-fill {
+    transition: none;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
