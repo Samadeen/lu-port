@@ -81,17 +81,16 @@ export default function AboutNowPlaying() {
   const playHref = track?.url ?? ABOUT_PLAYLIST_URL;
   const duration = track?.durationMs ?? 0;
   const progress = duration > 0 ? Math.min(progressMs / duration, 1) : 0.36;
-  const status = !live?.connected
+  const status = live?.isPlaying
     ? "ON AIR"
-    : live.isPlaying
-      ? "ON AIR"
-      : track
-        ? "LAST PLAYED"
-        : "OFF AIR";
+    : track
+      ? "LAST PLAYED"
+      : "ON AIR";
+  const radioPlaying = status === "ON AIR";
 
   return (
     <div className="mt-10 flex flex-col gap-10 lg:mt-14 lg:flex-row lg:items-start">
-      <AboutRadio status={status} playing={Boolean(live?.isPlaying)} />
+      <AboutRadio status={status} playing={radioPlaying} />
 
       <div className="w-full max-w-[560px] lg:pl-20 lg:pt-5">
         <p className="font-[family-name:var(--font-gelasio)] text-[12px] font-medium uppercase leading-[1.3] tracking-[0.96px] text-[#8a857e]">

@@ -114,12 +114,130 @@ body {
   animation: marquee-scroll 32s linear infinite;
 }
 
+@keyframes about-radio-glow {
+  0%,
+  100% {
+    box-shadow: 0px 20px 40px 0px rgba(102, 26, 26, 0.22);
+  }
+  50% {
+    box-shadow: 0px 24px 48px 0px rgba(102, 26, 26, 0.34);
+  }
+}
+
+@keyframes about-radio-speaker {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.035);
+  }
+  50% {
+    transform: scale(0.99);
+  }
+  75% {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes about-radio-hole {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: scale(1.35);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(0.92);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(1.2);
+    opacity: 0.85;
+  }
+}
+
+@keyframes about-radio-needle {
+  0%,
+  100% {
+    transform: translateX(-18px);
+  }
+  25% {
+    transform: translateX(22px);
+  }
+  50% {
+    transform: translateX(-12px);
+  }
+  75% {
+    transform: translateX(16px);
+  }
+}
+
+@keyframes about-radio-status {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes about-radio-knob {
+  0%,
+  100% {
+    transform: rotate(calc(var(--about-radio-swing, 28deg) * -1));
+  }
+  50% {
+    transform: rotate(var(--about-radio-swing, 28deg));
+  }
+}
+
+@keyframes about-polaroid-shake {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  20% {
+    transform: translateY(var(--about-polaroid-y, -12px)) rotate(-8deg)
+      scale(1.04);
+  }
+  40% {
+    transform: translateY(-4px) rotate(7deg) scale(1.02);
+  }
+  60% {
+    transform: translateY(-2px) rotate(-5deg) scale(1.01);
+  }
+  80% {
+    transform: translateY(0) rotate(3deg) scale(1);
+  }
+}
+
+figure:hover > .about-polaroid-card,
+figure:active > .about-polaroid-card,
+.about-polaroid-card.is-shaking {
+  animation: about-polaroid-shake var(--about-polaroid-duration, 0.48s) ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .btn-fill {
     transition: none;
   }
 
   .marquee-track {
+    animation: none;
+  }
+
+  [data-about-radio-playing='true'] * {
+    animation: none !important;
+  }
+
+  figure:hover > .about-polaroid-card,
+  figure:active > .about-polaroid-card,
+  .about-polaroid-card.is-shaking {
     animation: none;
   }
 }

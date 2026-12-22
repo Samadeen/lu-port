@@ -11,6 +11,8 @@ export const INTRO_EVENT = 'nwa:intro-complete';
 export const CAL_CHAT_URL =
   'https://cal.com/ugonwa-ohagwasi-8egmdj/i-am-available-for-a-chat';
 
+export const RESUME_PDF_URL = '/ugonwa-ohagwasi-resume.pdf';
+
 export const ROUTES = {
   home: '/',
   work: '/works',
@@ -18,6 +20,10 @@ export const ROUTES = {
   about: '/about',
   resume: '/resume',
 } as const;
+
+export function workDetailPath(slug: string) {
+  return `/works/${slug}` as const;
+}
 
 export const NAV_LINKS: readonly NavLink[] = [
   { href: ROUTES.work, label: 'Work' },

@@ -2,19 +2,6 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const TOKEN_FILE = path.join(process.cwd(), ".data", "spotify-refresh.json");
-const PKCE_FILE = path.join(process.cwd(), ".data", "spotify-pkce.json");
-const PKCE_TTL_MS = 30 * 60 * 1000;
-
-type PkceChallenge = {
-  verifier: string;
-  redirectUri: string;
-  createdAt: number;
-};
-
-declare global {
-  // eslint-disable-next-line no-var
-  var __nwaSpotifyPkce: Map<string, PkceChallenge> | undefined;
-}
 
 export const SPOTIFY_SCOPES = [
   "user-read-currently-playing",
@@ -61,76 +48,6 @@ export function spotifyConfigured() {
   return Boolean(clientId());
 }
 
-function pkceMemory() {
-  if (!globalThis.__nwaSpotifyPkce) {
-    globalThis.__nwaSpotifyPkce = new Map();
-  }
-  return globalThis.__nwaSpotifyPkce;
-}
-
-async function readPkceFile() {
-  try {
-    const raw = await readFile(PKCE_FILE, "utf8");
-    return JSON.parse(raw) as Record<string, PkceChallenge>;
-  } catch {
-    return {};
-  }
-}
-
-async function writePkceFile(store: Record<string, PkceChallenge>) {
-  await mkdir(path.dirname(PKCE_FILE), { recursive: true });
-  await writeFile(PKCE_FILE, JSON.stringify(store, null, 2), "utf8");
-}
-
-export async function savePkceChallenge(
-  state: string,
-  verifier: string,
-  redirectUri: string,
-) {
-  const entry: PkceChallenge = {
-    verifier,
-    redirectUri,
-    createdAt: Date.now(),
-  };
-
-  pkceMemory().clear();
-  pkceMemory().set(state, entry);
-  await writePkceFile({ [state]: entry });
-}
-
-export async function takePkceChallenge(state: string) {
-  const memory = pkceMemory();
-  const fromMemory = memory.get(state);
-  if (fromMemory) {
-    memory.delete(state);
-    if (Date.now() - fromMemory.createdAt <= PKCE_TTL_MS) {
-      await writePkceFile({});
-      return {
-        verifier: fromMemory.verifier,
-        redirectUri: fromMemory.redirectUri,
-      };
-    }
-  }
-
-  const store = await readPkceFile();
-  const fromFile = store[state];
-  if (!fromFile) {
-    return null;
-  }
-
-  delete store[state];
-  await writePkceFile(store);
-
-  if (Date.now() - fromFile.createdAt > PKCE_TTL_MS) {
-    return null;
-  }
-
-  return {
-    verifier: fromFile.verifier,
-    redirectUri: fromFile.redirectUri,
-  };
-}
-
 async function readRefreshToken() {
   if (process.env.SPOTIFY_REFRESH_TOKEN) {
     return process.env.SPOTIFY_REFRESH_TOKEN;
@@ -146,6 +63,12 @@ async function readRefreshToken() {
 }
 
 export async function saveRefreshToken(refreshToken: string) {
+  // Local/dev: persist to disk. On Vercel the filesystem is ephemeral, so
+  // production should set SPOTIFY_REFRESH_TOKEN in project env vars.
+  if (process.env.VERCEL) {
+    return;
+  }
+
   await mkdir(path.dirname(TOKEN_FILE), { recursive: true });
   await writeFile(
     TOKEN_FILE,

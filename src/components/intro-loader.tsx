@@ -1,14 +1,14 @@
-"use client";
+'use client';
 
-import { useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from 'react';
 import {
   finishIntro,
   playIntroAnimation,
   prefersReducedMotion,
-} from "@/src/animations";
-import { ASSETS, INTRO_FALLBACK_MS } from "@/src/constants";
+} from '@/src/animations';
+import { ASSETS, INTRO_FALLBACK_MS } from '@/src/constants';
 
-export { onIntroComplete } from "@/src/animations";
+export { onIntroComplete } from '@/src/animations';
 
 export default function IntroLoader() {
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -19,17 +19,18 @@ export default function IntroLoader() {
     const overlay = overlayRef.current;
     const logoWrap = logoWrapRef.current;
     const underline = underlineRef.current;
-    const headerLogo = document.querySelector<HTMLElement>("[data-header-logo]");
+    const headerLogo =
+      document.querySelector<HTMLElement>('[data-header-logo]');
 
     if (!overlay || !logoWrap || !underline) {
       finishIntro();
       return;
     }
 
-    document.documentElement.style.overflow = "hidden";
+    document.documentElement.style.overflow = 'hidden';
 
     if (prefersReducedMotion()) {
-      overlay.style.display = "none";
+      overlay.style.display = 'none';
       finishIntro();
       return;
     }
@@ -37,14 +38,14 @@ export default function IntroLoader() {
     const ctx = playIntroAnimation(
       { overlay, logoWrap, underline, headerLogo },
       () => {
-        overlay.style.display = "none";
+        overlay.style.display = 'none';
         finishIntro();
-      },
+      }
     );
 
     const fallback = window.setTimeout(() => {
       if (!window.__nwaIntroDone) {
-        overlay.style.display = "none";
+        overlay.style.display = 'none';
         finishIntro();
       }
     }, INTRO_FALLBACK_MS);
@@ -68,10 +69,7 @@ export default function IntroLoader() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={ASSETS.logo} alt="" />
         </div>
-        <div
-          ref={underlineRef}
-          className="h-[6px] w-[82px] rounded-full bg-[#c2363c]"
-        />
+        <div ref={underlineRef} className="h-[6px] w-[82px] rounded-full " />
         <span className="sr-only">Loading nwa</span>
       </div>
     </div>

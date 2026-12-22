@@ -1,3 +1,4 @@
+import { workPath } from "../content";
 import WorkCard from "./work-card";
 import BatonThumb from "./baton-thumb";
 import DogearThumb from "./dogear-thumb";
@@ -17,6 +18,7 @@ export default function WorkRowNma() {
           title="Nma Cleaning Co."
           description="A booking site for a cleaning company: two cities, two calendars."
           action="Read the case study →"
+          href={workPath("nma")}
           preview={
             <WorksThumbStage>
               <NmaThumb />

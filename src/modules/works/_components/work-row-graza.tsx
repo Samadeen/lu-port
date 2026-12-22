@@ -1,3 +1,4 @@
+import { workPath } from "../content";
 import WorkCard, { LadleThumb } from "./work-card";
 import CoverlineThumb from "./coverline-thumb";
 import GrazaThumb from "./graza-thumb";
@@ -28,6 +29,7 @@ export default function WorkRowGraza() {
           title="Ladle"
           description="A meal kit cancel flow that asks why you’re leaving, then lets you go cleanly."
           action="Read the case study →"
+          href={workPath("ladle")}
           preview={<LadleThumb />}
         />
         <WorkCard
@@ -36,6 +38,7 @@ export default function WorkRowGraza() {
           title="Coverline"
           description="Near-expiry calls become warehouse tasks with an owner and a count."
           action="Read the case study →"
+          href={workPath("coverline")}
           preview={
             <WorksThumbStage>
               <CoverlineThumb />

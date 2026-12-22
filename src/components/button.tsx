@@ -31,8 +31,10 @@ export default function Button(props: ButtonProps) {
 
   if ("href" in rest && rest.href) {
     const { href, ...anchorProps } = rest;
+    const useAnchor =
+      isExternalHref(href) || Boolean(anchorProps.download);
 
-    if (isExternalHref(href)) {
+    if (useAnchor) {
       return (
         <a href={href} className={classes} {...anchorProps}>
           {content}

@@ -6,7 +6,7 @@ import {
   CAL_CHAT_URL,
   CONTACT_EMAIL,
   NAV_LINKS,
-  ROUTES,
+  RESUME_PDF_URL,
   SOCIAL_LINKS,
 } from "@/src/constants";
 
@@ -53,7 +53,8 @@ const Footer = () => {
                   Book a chat
                 </Button>
                 <Button
-                  href={ROUTES.resume}
+                  href={RESUME_PDF_URL}
+                  download
                   style="secondary"
                   className="footer-btn px-[22px] py-[13px]"
                 >

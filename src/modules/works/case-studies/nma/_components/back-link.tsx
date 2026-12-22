@@ -1,0 +1,17 @@
+import Link from "next/link";
+import { ROUTES } from "@/src/constants";
+
+export default function NmaBackLink() {
+  return (
+    <div className="bg-[#f6f2ec] px-6 pt-6 lg:px-20 lg:pt-7">
+      <div className="mx-auto w-full max-w-[1440px]">
+        <Link
+          href={ROUTES.work}
+          className="text-[15px] font-bold leading-none text-[#5e5954] transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#c2363c]"
+        >
+          ← Back to all work
+        </Link>
+      </div>
+    </div>
+  );
+}

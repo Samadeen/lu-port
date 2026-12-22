@@ -1,3 +1,5 @@
+"use client";
+
 import { ABOUT_POLAROIDS } from "../constants";
 import StoryPolaroid from "./story-polaroid";
 
@@ -77,7 +79,7 @@ const OffTheClock = () => {
             </p>
           </div>
 
-          <div className="relative grid w-full grid-cols-2 justify-items-center gap-x-3 gap-y-8 overflow-x-clip lg:ml-[70px] lg:block lg:h-[620px] lg:w-[760px] lg:shrink-0 lg:overflow-visible">
+          <div className="relative grid w-full grid-cols-2 justify-items-center gap-x-3 gap-y-8 overflow-visible lg:ml-[70px] lg:block lg:h-[620px] lg:w-[760px] lg:shrink-0">
             {ABOUT_POLAROIDS.map((polaroid) => (
               <StoryPolaroid key={polaroid.caption} {...polaroid} />
             ))}

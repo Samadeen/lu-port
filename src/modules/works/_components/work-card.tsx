@@ -11,6 +11,7 @@ export default function WorkCard({
   description,
   action,
   preview,
+  href = ROUTES.work,
 }: {
   category: WorkCategory;
   meta: string;
@@ -18,10 +19,11 @@ export default function WorkCard({
   description: string;
   action: string;
   preview: ReactNode;
+  href?: string;
 }) {
   return (
     <Link
-      href={ROUTES.work}
+      href={href}
       data-works-card
       data-work-category={category}
       className="group flex w-full flex-col items-start transition-transform duration-300 ease-out hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-[#c2363c] motion-reduce:transform-none motion-reduce:transition-none"

@@ -1,3 +1,4 @@
+import { workPath } from "../content";
 import WorkCard from "./work-card";
 import AlaweeThumb from "./alawee-thumb";
 import EarlyLogisticsThumb from "./early-logistics-thumb";
@@ -17,6 +18,7 @@ export default function WorkRowAlawee() {
           title="Alawee"
           description="An allowance app for parents and university students. 2023 case study, redesigned in 2026."
           action="Read the redesign →"
+          href={workPath("alawee")}
           preview={
             <WorksThumbStage>
               <AlaweeThumb />
@@ -41,6 +43,7 @@ export default function WorkRowAlawee() {
           title="Halden & Vale"
           description="Listings, property detail and floor plans for a real estate agency."
           action="See the designs →"
+          href={workPath("halden-vale")}
           preview={
             <WorksThumbStage>
               <HaldenThumb />
