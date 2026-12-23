@@ -8,12 +8,12 @@ export default function AramiThumb() {
                   <div className="content-stretch flex flex-col items-center overflow-clip pb-[9.6px] pt-[11.2px] relative shrink-0 w-full">
                     <div className="h-[29.2px] relative shrink-0 w-[36.8px]">
                       <div className="absolute h-[29.2px] left-0 top-0 w-[36.8px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/works/row6/abbf3.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/works/row6/abbf3.png" />
                       </div>
                     </div>
                   </div>
                   <div className="h-[320px] relative shrink-0 w-full">
-                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/59c77.png" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/59c77.png" />
                   </div>
                   <div className="content-stretch flex flex-col items-center overflow-clip pb-[4px] pt-[19.2px] px-[17.6px] relative shrink-0 w-full">
                     <p className="[word-break:break-word] font-[family-name:var(--font-manrope)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[#6b655d] text-[4.2px] text-center tracking-[1.176px] uppercase whitespace-nowrap">
@@ -41,7 +41,7 @@ export default function AramiThumb() {
                   </div>
                   <div className="h-[20.8px] relative shrink-0 w-[4px]" />
                   <div className="h-[320px] relative shrink-0 w-full">
-                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/2a644.png" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/2a644.png" />
                   </div>
                   <div className="bg-[#f2eee6] content-stretch flex flex-col items-start overflow-clip pb-[17.6px] pt-[16px] px-[17.6px] relative shrink-0 w-full">
                     <p className="[word-break:break-word] font-[family-name:var(--font-manrope)] font-semibold font-semibold leading-[normal] min-w-full relative shrink-0 text-[#6b655d] text-[4.2px] text-left tracking-[1.176px] uppercase w-[min-content]">{`Why it's our bestseller`}</p>
@@ -91,7 +91,7 @@ export default function AramiThumb() {
                   </div>
                   <div className="content-stretch flex gap-[8.8px] items-center overflow-clip px-[14.4px] relative shrink-0 w-full">
                     <div className="h-[106.8px] relative shrink-0 w-[80px]">
-                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/d99b5.png" />
+                       <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row6/d99b5.png" />
                     </div>
                     <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative">
                       <p className="[word-break:break-word] font-[family-name:var(--font-manrope)] font-normal font-normal leading-[normal] min-w-full relative shrink-0 text-[#141414] text-[4.8px] text-left tracking-[0.96px] w-[min-content]">
