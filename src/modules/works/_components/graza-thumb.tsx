@@ -9,7 +9,7 @@ export default function GrazaThumb() {
                     <div className="bg-[var(--color-bg-canvas,#f6e6d9)] content-stretch flex flex-col items-center py-[10.769px] relative shrink-0 w-[150px]">
                       <div className="bg-[var(--color-bg-canvas,#f6e6d9)] content-stretch flex items-start px-[7.692px] py-[5.385px] relative rounded-[4.615px] shrink-0">
                         <div className="h-[16.923px] relative shrink-0 w-[61.538px]">
-                          <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/f09f9.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/f09f9.png" />
                         </div>
                       </div>
                     </div>
@@ -27,7 +27,7 @@ export default function GrazaThumb() {
                         <div className="flex-none rotate-5">
                           <div className="h-[16.215px] relative w-[47.692px]">
                             <div className="absolute h-[16.215px] left-0 top-0 w-[47.692px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/379f2.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/379f2.svg" />
                             </div>
                             <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-[family-name:var(--font-courier)] font-bold h-[16.215px] justify-center leading-[0] left-[23.85px] not-italic text-[#d1e030] text-[4.769px] text-center top-[8.11px] tracking-[0.4769px] w-[47.692px]">
                               <p className="leading-[5.246px]">YES, CHEF</p>
@@ -53,7 +53,7 @@ export default function GrazaThumb() {
                               <div className="content-stretch flex gap-[6.154px] items-start overflow-clip relative shrink-0 w-full">
                                 <div className="bg-[#f6e6d9] border-[#3c422e] border-[0.385px] border-dashed content-stretch flex flex-col h-[46.923px] items-center justify-center overflow-clip px-[3.077px] py-[3.846px] relative rounded-[3.077px] shrink-0 w-[37.692px]">
                                   <div className="relative shrink-0 size-[12.308px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4e95c.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4e95c.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-archivo)] font-normal font-normal leading-[5.385px] relative shrink-0 text-[#5c6350] text-[4.231px] text-center w-[30.769px]" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     Photo: whatever you cook tonight
@@ -104,7 +104,7 @@ export default function GrazaThumb() {
                         <div className="absolute flex h-[18.712px] items-center justify-center left-[45.38px] top-[1.19px] w-[51.541px]">
                           <div className="-rotate-3 flex-none">
                             <div className="h-[16.077px] relative w-[50.769px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4fd6a.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4fd6a.svg" />
                             </div>
                           </div>
                         </div>
@@ -121,7 +121,7 @@ export default function GrazaThumb() {
                         <span className="leading-[16.923px]">.</span>
                       </p>
                       <div className="absolute h-[3.692px] left-[97.47px] top-[42.69px] w-[27.692px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/db040.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/db040.svg" />
                       </div>
                       <div className="content-stretch flex gap-[4.615px] items-start overflow-clip relative shrink-0 w-full">
                         <div className="bg-[#d1e030] content-stretch flex flex-[1_0_0] flex-col gap-[3.077px] items-start min-w-px overflow-clip px-[4.615px] py-[5.385px] relative rounded-[4.615px]">
@@ -129,7 +129,7 @@ export default function GrazaThumb() {
                             SAUTÉ STATION
                           </p>
                           <div className="h-[57.692px] relative shrink-0 w-full">
-                            <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/9e633.png" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/9e633.png" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument)] leading-[normal] not-italic relative shrink-0 text-[#3c422e] text-[11.538px] text-left whitespace-nowrap">
                             “Sizzle”
@@ -148,7 +148,7 @@ export default function GrazaThumb() {
                             GARNISH STATION
                           </p>
                           <div className="h-[57.692px] relative shrink-0 w-full">
-                            <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/cd28e.png" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/cd28e.png" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument)] leading-[normal] not-italic relative shrink-0 text-[#3c422e] text-[11.538px] text-left whitespace-nowrap">
                             “Drizzle”
@@ -185,7 +185,7 @@ export default function GrazaThumb() {
                             </p>
                             <div className="h-0 relative shrink-0 w-full">
                               <div className="absolute inset-[-0.38px_0_0_0]">
-                                <img alt="" className="block max-w-none size-full" src="/images/works/row2/4fea0.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/4fea0.svg" />
                               </div>
                             </div>
                             <div className="content-stretch flex items-end justify-between overflow-clip relative shrink-0 w-full">
@@ -199,7 +199,7 @@ export default function GrazaThumb() {
                               </div>
                               <div className="content-stretch flex gap-[1.538px] items-center overflow-clip relative shrink-0">
                                 <div className="relative shrink-0 size-[11.077px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/6e705.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/6e705.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-courier)] font-bold leading-[normal] not-italic relative shrink-0 text-[#3c422e] text-[5px] text-center tracking-[0.3px] whitespace-nowrap">
                                   $14 VALUE
@@ -235,7 +235,7 @@ export default function GrazaThumb() {
                     <div className="bg-[var(--color-bg-canvas,#f6e6d9)] content-stretch flex flex-col items-center py-[10.769px] relative shrink-0 w-[150px]">
                       <div className="bg-[var(--color-bg-canvas,#f6e6d9)] content-stretch flex items-start px-[7.692px] py-[5.385px] relative rounded-[4.615px] shrink-0">
                         <div className="h-[16.923px] relative shrink-0 w-[61.538px]">
-                          <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/f09f9.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src="/images/selected-work/row2/f09f9.png" />
                         </div>
                       </div>
                     </div>
@@ -260,7 +260,7 @@ export default function GrazaThumb() {
                           </p>
                         </div>
                         <div className="h-[80.385px] relative rounded-[2.308px] shrink-0 w-full">
-                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[2.308px] size-full" src="/images/selected-work/row2/42599.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[2.308px] size-full" src="/images/selected-work/row2/42599.png" />
                         </div>
                         <div className="[word-break:break-word] content-stretch flex font-[family-name:var(--font-courier)] font-bold items-start justify-between leading-[6.154px] not-italic overflow-clip relative shrink-0 text-[4.615px] text-[color:var(--color-text-secondary,#5c6350)] text-left tracking-[0.3692px] uppercase w-full whitespace-nowrap">
                           <p className="relative shrink-0">
@@ -273,20 +273,20 @@ export default function GrazaThumb() {
                         <div className="absolute flex h-[26.26px] items-center justify-center left-[-22.75px] top-[-1.92px] w-[29.01px]">
                           <div className="flex-none rotate-40">
                             <div className="h-[8.462px] relative w-[30.769px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4b62e.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/4b62e.svg" />
                             </div>
                           </div>
                         </div>
                         <div className="absolute flex h-[26.26px] items-center justify-center left-[118.85px] top-[-17.86px] w-[29.01px]">
                           <div className="-rotate-40 flex-none">
                             <div className="h-[8.462px] relative w-[30.769px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/6b2c2.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/6b2c2.svg" />
                             </div>
                           </div>
                         </div>
                       </div>
                       <div className="absolute left-[2.31px] size-[16.923px] top-[161.92px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/ed410.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/ed410.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-archivo)] font-normal font-normal leading-[9.231px] min-w-full relative shrink-0 text-[5.769px] text-[color:var(--color-text-primary,#3c422e)] text-center w-[min-content]" style={{ fontVariationSettings: '"wdth" 100' }}>
                         Every ticket hides free shipping, a free Frizzle Spray, 15% off gift sets… or nothing at all.
@@ -297,7 +297,7 @@ export default function GrazaThumb() {
                         </p>
                       </div>
                       <div className="absolute h-[5.385px] left-[57.88px] top-[44.62px] w-[39.231px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/be9d4.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/be9d4.svg" />
                       </div>
                     </div>
                     <div className="bg-[var(--color-bg-ink,#3c422e)] content-stretch flex flex-col gap-[6.154px] items-center px-[7.692px] py-[16.923px] relative shrink-0 w-full">
@@ -318,7 +318,7 @@ export default function GrazaThumb() {
                             <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-center min-w-px overflow-clip relative">
                               <div className="h-0 relative shrink-0 w-full">
                                 <div className="absolute inset-[-0.38px_0_0_0]">
-                                  <img alt="" className="block max-w-none size-full" src="/images/works/row2/3f8dd.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/3f8dd.svg" />
                                 </div>
                               </div>
                             </div>
@@ -335,7 +335,7 @@ export default function GrazaThumb() {
                             <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-center min-w-px overflow-clip relative">
                               <div className="h-0 relative shrink-0 w-full">
                                 <div className="absolute inset-[-0.38px_0_0_0]">
-                                  <img alt="" className="block max-w-none size-full" src="/images/works/row2/ea7b1.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/ea7b1.svg" />
                                 </div>
                               </div>
                             </div>
@@ -352,7 +352,7 @@ export default function GrazaThumb() {
                             <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-center min-w-px overflow-clip relative">
                               <div className="h-0 relative shrink-0 w-full">
                                 <div className="absolute inset-[-0.38px_0_0_0]">
-                                  <img alt="" className="block max-w-none size-full" src="/images/works/row2/6b45c.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/6b45c.svg" />
                                 </div>
                               </div>
                             </div>
@@ -363,7 +363,7 @@ export default function GrazaThumb() {
                         </div>
                         <div className="h-0 relative shrink-0 w-full">
                           <div className="absolute inset-[-0.38px_0_0_0]">
-                            <img alt="" className="block max-w-none size-full" src="/images/works/row2/5f88c.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/5f88c.svg" />
                           </div>
                         </div>
                         <div className="content-stretch flex gap-[3.077px] items-center overflow-clip relative shrink-0 w-full">
@@ -374,7 +374,7 @@ export default function GrazaThumb() {
                             <div className="content-stretch flex flex-[1_0_0] flex-col h-full items-start justify-center min-w-px overflow-clip relative">
                               <div className="h-0 relative shrink-0 w-full">
                                 <div className="absolute inset-[-0.38px_0_0_0]">
-                                  <img alt="" className="block max-w-none size-full" src="/images/works/row2/18234.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row2/18234.svg" />
                                 </div>
                               </div>
                             </div>
@@ -401,7 +401,7 @@ export default function GrazaThumb() {
                         <div className="flex-none rotate-[1.2deg] w-full">
                           <div className="bg-size-[153.84615659713745px_153.84615659713745px] bg-top-left content-stretch drop-shadow-[0px_2.308px_2.692px_rgba(51,38,20,0.28)] flex gap-[5.385px] h-[49.231px] items-center p-[4.615px] relative rounded-[2.308px] w-full" style={{ backgroundImage: `url("/images/selected-work/row2/e6baf.png")` }}>
                             <div className="relative rounded-[1.538px] shrink-0 size-[40px]">
-                              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/69544.png" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/69544.png" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2.308px] items-start min-w-px overflow-clip relative text-[color:var(--color-text-primary,#3c422e)] text-left">
                               <p className="font-[family-name:var(--font-instrument)] leading-[1.04] not-italic relative shrink-0 text-[7.308px] tracking-[-0.0731px] w-full">
@@ -419,7 +419,7 @@ export default function GrazaThumb() {
                             <div className="absolute flex h-[10.184px] items-center justify-center left-[52.93px] top-[-4.23px] w-[28.169px]">
                               <div className="flex-none rotate-[3.6deg]">
                                 <div className="h-[8.462px] relative w-[27.692px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/bbd05.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/bbd05.svg" />
                                 </div>
                               </div>
                             </div>
@@ -430,7 +430,7 @@ export default function GrazaThumb() {
                         <div className="flex-none rotate-[-1.2deg] w-full">
                           <div className="bg-size-[153.84615659713745px_153.84615659713745px] bg-top-left content-stretch drop-shadow-[0px_2.308px_2.692px_rgba(51,38,20,0.28)] flex gap-[5.385px] h-[49.231px] items-center p-[4.615px] relative rounded-[2.308px] w-full" style={{ backgroundImage: `url("/images/selected-work/row2/e6baf.png")` }}>
                             <div className="relative rounded-[1.538px] shrink-0 size-[40px]">
-                              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/b2831.png" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/b2831.png" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2.308px] items-start min-w-px overflow-clip relative text-[color:var(--color-text-primary,#3c422e)] text-left">
                               <p className="font-[family-name:var(--font-instrument)] leading-[1.04] not-italic relative shrink-0 text-[7.308px] tracking-[-0.0731px] w-full">
@@ -448,7 +448,7 @@ export default function GrazaThumb() {
                             <div className="absolute flex h-[10.184px] items-center justify-center left-[53.46px] top-[-5.97px] w-[28.169px]">
                               <div className="flex-none rotate-[-3.6deg]">
                                 <div className="h-[8.462px] relative w-[27.692px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/66c90.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/66c90.svg" />
                                 </div>
                               </div>
                             </div>
@@ -459,7 +459,7 @@ export default function GrazaThumb() {
                         <div className="flex-none rotate-[0.8deg] w-full">
                           <div className="bg-size-[153.84615659713745px_153.84615659713745px] bg-top-left content-stretch drop-shadow-[0px_2.308px_2.692px_rgba(51,38,20,0.28)] flex gap-[5.385px] h-[49.231px] items-center p-[4.615px] relative rounded-[2.308px] w-full" style={{ backgroundImage: `url("/images/selected-work/row2/e6baf.png")` }}>
                             <div className="relative rounded-[1.538px] shrink-0 size-[40px]">
-                              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/eebe2.png" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.538px] size-full" src="/images/selected-work/row2/eebe2.png" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2.308px] items-start min-w-px overflow-clip relative text-[color:var(--color-text-primary,#3c422e)] text-left">
                               <p className="font-[family-name:var(--font-instrument)] leading-[1.04] not-italic relative shrink-0 text-[7.308px] tracking-[-0.0731px] w-full">
@@ -477,7 +477,7 @@ export default function GrazaThumb() {
                             <div className="absolute flex h-[9.614px] items-center justify-center left-[53.11px] top-[-4.23px] w-[28.022px]">
                               <div className="flex-none rotate-[2.4deg]">
                                 <div className="h-[8.462px] relative w-[27.692px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/7f61b.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/7f61b.svg" />
                                 </div>
                               </div>
                             </div>
