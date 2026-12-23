@@ -11,10 +11,10 @@ export default function EarlyLogisticsThumb() {
                     </p>
                     <div className="content-stretch flex gap-[2.29px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[6.489px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/81844.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/81844.svg" />
                       </div>
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/2c020.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/2c020.svg" />
                       </div>
                     </div>
                   </div>
@@ -41,7 +41,7 @@ export default function EarlyLogisticsThumb() {
                       </p>
                       <div className="bg-[var(--lime,#81c807)] content-stretch flex gap-[3.053px] items-center justify-center overflow-clip px-[7.634px] py-[6.107px] relative rounded-[381.298px] shrink-0 w-full">
                         <div className="relative shrink-0 size-[6.87px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/2d951.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/2d951.svg" />
                         </div>
                         <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-semibold font-semibold leading-[8.397px] not-italic relative shrink-0 text-[6.107px] text-[color:var(--ink,#10120c)] text-left whitespace-nowrap">
                           Start a delivery
@@ -59,7 +59,7 @@ export default function EarlyLogisticsThumb() {
                     <div className="bg-[var(--paper,white)] content-stretch flex gap-[4.58px] items-center overflow-clip p-[6.107px] relative rounded-[6.87px] shrink-0 w-full">
                       <div className="bg-[var(--mint,#eef7df)] content-stretch flex items-start overflow-clip p-[3.817px] relative rounded-[4.58px] shrink-0">
                         <div className="relative shrink-0 size-[7.634px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/e3961.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/e3961.svg" />
                         </div>
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[1.527px] items-start min-w-px overflow-clip relative">
@@ -76,13 +76,13 @@ export default function EarlyLogisticsThumb() {
                         </div>
                       </div>
                       <div className="relative shrink-0 size-[6.87px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/f4666.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/f4666.svg" />
                       </div>
                     </div>
                     <div className="bg-[var(--paper,white)] content-stretch flex gap-[4.58px] items-center overflow-clip p-[6.107px] relative rounded-[6.87px] shrink-0 w-full">
                       <div className="bg-[var(--mint,#eef7df)] content-stretch flex items-start overflow-clip p-[3.817px] relative rounded-[4.58px] shrink-0">
                         <div className="relative shrink-0 size-[7.634px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/e96ed.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/e96ed.svg" />
                         </div>
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[1.527px] items-start min-w-px overflow-clip relative">
@@ -99,7 +99,7 @@ export default function EarlyLogisticsThumb() {
                         </div>
                       </div>
                       <div className="relative shrink-0 size-[6.87px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/debae.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/debae.svg" />
                       </div>
                     </div>
                     <div className="content-stretch flex flex-col gap-[4.58px] items-start overflow-clip relative shrink-0 w-full">
@@ -150,7 +150,7 @@ export default function EarlyLogisticsThumb() {
                         <div className="content-stretch flex flex-col gap-[2.29px] items-center overflow-clip relative shrink-0">
                           <div className="border-[0.382px] border-[var(--line,#e3e8da)] border-solid content-stretch flex items-center justify-center overflow-clip relative rounded-[381.298px] shrink-0 size-[19.847px]">
                             <div className="relative shrink-0 size-[7.634px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/d85fc.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/d85fc.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium font-medium leading-[6.107px] not-italic relative shrink-0 text-[4.58px] text-[color:var(--muted,#5a6152)] text-left whitespace-nowrap">
@@ -163,7 +163,7 @@ export default function EarlyLogisticsThumb() {
                   <div className="bg-[var(--paper,white)] content-stretch flex items-start justify-between overflow-clip pb-[11.45px] pt-[3.817px] px-[10.687px] relative shrink-0 w-full">
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/3c18e.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/3c18e.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-semibold font-semibold leading-[5.725px] not-italic relative shrink-0 text-[4.198px] text-[color:var(--ink,#10120c)] text-left whitespace-nowrap">
                         Home
@@ -171,7 +171,7 @@ export default function EarlyLogisticsThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/838ad.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/838ad.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium font-medium leading-[5.725px] not-italic relative shrink-0 text-[4.198px] text-[color:var(--muted,#5a6152)] text-left whitespace-nowrap">
                         Deliveries
@@ -179,7 +179,7 @@ export default function EarlyLogisticsThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/61509.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/61509.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium font-medium leading-[5.725px] not-italic relative shrink-0 text-[4.198px] text-[color:var(--muted,#5a6152)] text-left whitespace-nowrap">
                         Wallet
@@ -187,7 +187,7 @@ export default function EarlyLogisticsThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/5ae6c.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/5ae6c.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium font-medium leading-[5.725px] not-italic relative shrink-0 text-[4.198px] text-[color:var(--muted,#5a6152)] text-left whitespace-nowrap">
                         Account
