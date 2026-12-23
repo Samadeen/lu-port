@@ -7,12 +7,12 @@ export default function ScaThumb() {
       <div className="absolute bg-white content-stretch flex flex-col h-[280px] items-start left-[30px] overflow-clip rounded-[10px] shadow-[0px_10px_24px_0px_rgba(0,0,0,0.12)] top-[36px] w-[340px]">
         <div className="bg-[var(--sca-velvet,#5c0335)] h-[212.5px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[212.5px] left-0 top-0 w-[340px]">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/8017a.png" />
+             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/8017a.png" />
           </div>
           <div className="absolute h-[212.5px] left-0 top-0 w-[340px]" style={{ backgroundImage: "linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, 0) 100%), linear-gradient(90deg, rgba(92, 3, 53, 0.97) 0%, rgba(92, 3, 53, 0.9) 36%, rgba(92, 3, 53, 0.4) 58%, rgba(92, 3, 53, 0) 78%, rgba(92, 3, 53, 0) 100%)" }} />
           <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip px-[15.111px] py-[6.611px] top-0 w-[340px]">
             <div className="relative shrink-0 size-[15.111px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f7c80.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f7c80.png" />
             </div>
             <div className="[word-break:break-word] content-stretch flex gap-[6.139px] items-start leading-[normal] overflow-clip relative shrink-0 text-[3.542px] whitespace-nowrap">
               <p className="font-[family-name:var(--font-figtree)] font-semibold font-semibold relative shrink-0 text-[color:var(--sca-blush,#ffb8e0)]">
@@ -114,97 +114,97 @@ export default function ScaThumb() {
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   SHE CODE AFRICA
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[6.139px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                   LAGOS CHAPTER
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6e488.svg" />
                 </div>
               </div>
             </div>
@@ -216,241 +216,241 @@ export default function ScaThumb() {
                   LEARN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   GROW
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEAD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CONNECT
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   HAVE FUN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   BUILD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   MENTOR
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CELEBRATE
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEARN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   GROW
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEAD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CONNECT
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   HAVE FUN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   BUILD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   MENTOR
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CELEBRATE
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEARN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   GROW
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEAD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CONNECT
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   HAVE FUN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   BUILD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   MENTOR
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CELEBRATE
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEARN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   GROW
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEAD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CONNECT
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   HAVE FUN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   BUILD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   MENTOR
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CELEBRATE
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEARN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   GROW
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   LEAD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CONNECT
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   HAVE FUN
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   BUILD
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   MENTOR
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-anton)] font-normal leading-[normal] not-italic relative shrink-0 text-[7.083px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
                   CELEBRATE
                 </p>
                 <div className="relative shrink-0 size-[2.833px]">
-                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/86bc7.svg" />
                 </div>
               </div>
             </div>
@@ -458,11 +458,11 @@ export default function ScaThumb() {
         </div>
         <div className="bg-[var(--sca-white,white)] h-[318.278px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[158.395px] left-[-1.89px] top-[48.17px] w-[306.944px]">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/73a02.png" />
+             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/73a02.png" />
           </div>
           <div className="absolute bg-gradient-to-b from-[rgba(255,255,255,0)] h-[47.222px] left-0 to-white top-[207.78px] w-[59.028px]" />
           <div className="absolute h-[403.042px] left-0 top-0 w-[340px]">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/ff2db.svg" />
+             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/ff2db.svg" />
           </div>
           <div className="-translate-x-1/2 [word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-light font-light leading-[0] left-[233.8px] text-[20.778px] text-[color:var(--sca-velvet,#5c0335)] text-center top-[18.89px] tracking-[-0.6233px] whitespace-nowrap">
             <p className="leading-[1.02] mb-0 text-[color:var(--sca-grape,#7d355d)]">Lagos is our stage.</p>
@@ -480,17 +480,17 @@ export default function ScaThumb() {
           <div className="absolute bg-[var(--sca-white,white)] border-[var(--sca-velvet,#5c0335)] border-l-[0.236px] border-solid border-t-[0.236px] h-[173.778px] left-[59.03px] overflow-clip top-[144.5px] w-[282.153px]">
             <div className="absolute h-[70.833px] left-[103.06px] top-[-0.24px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/7cc40.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/7cc40.svg" />
               </div>
             </div>
             <div className="absolute h-0 left-[-0.24px] top-[70.6px] w-[282.153px]">
               <div className="absolute inset-[-0.12px_0]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/9659c.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/9659c.svg" />
               </div>
             </div>
             <div className="absolute h-[70.833px] left-[-0.24px] top-[-0.24px] w-[103.299px]">
               <div className="absolute inset-[-0.14%_0]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/fbce4.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/fbce4.svg" />
               </div>
             </div>
             <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[8.26px] text-[2.833px] text-[color:var(--sca-magenta,#b70569)] top-[6.61px] tracking-[0.2267px] whitespace-nowrap">
@@ -511,7 +511,7 @@ export default function ScaThumb() {
                 Workshops and deep dives on real tools, taught by women who use them every day.
               </p>
               <div className="absolute h-[79.333px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[71.384px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/57210.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/57210.png" />
               </div>
               <div className="absolute bg-[var(--sca-magenta,#b70569)] h-[79.333px] left-[5.43px] mix-blend-color opacity-0 top-[31.4px] w-[71.384px]" />
             </div>
@@ -523,7 +523,7 @@ export default function ScaThumb() {
                 Meetups and mentorship, so nobody in the city learns alone.
               </p>
               <div className="absolute h-[79.333px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[71.384px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/8e461.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/8e461.png" />
               </div>
               <div className="absolute bg-[var(--sca-magenta,#b70569)] h-[79.333px] left-[5.43px] mix-blend-color opacity-0 top-[31.4px] w-[71.384px]" />
             </div>
@@ -535,31 +535,31 @@ export default function ScaThumb() {
                 Volunteer roles that turn members into the people running the room.
               </p>
               <div className="absolute h-[79.333px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[71.384px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/46ad6.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/46ad6.png" />
               </div>
               <div className="absolute bg-[var(--sca-magenta,#b70569)] h-[79.333px] left-[5.43px] mix-blend-color opacity-0 top-[31.4px] w-[71.384px]" />
             </div>
             <div className="absolute h-[47.931px] left-[-0.24px] top-[1.65px] w-[282.153px]">
-              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/4fbd2.svg" />
+               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/4fbd2.svg" />
             </div>
           </div>
         </div>
         <div className="bg-[var(--sca-white,white)] h-[338.347px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[225.722px] left-[-4.72px] top-[-1.42px] w-[401.389px]">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/bc80e.png" />
+             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/bc80e.png" />
           </div>
           <div className="absolute bg-gradient-to-r from-white h-[225.722px] left-0 to-[rgba(255,255,255,0)] top-[-1.18px] w-[122.778px]" />
           <div className="absolute bg-gradient-to-b from-[rgba(255,255,255,0)] h-[23.611px] left-0 to-white top-[159.37px] w-[340px]" />
           <div className="absolute bg-[var(--sca-white,white)] h-[77.917px] left-[266.81px] overflow-clip top-[62.57px] w-[73.194px]">
             <div className="absolute h-[225.722px] left-[-271.53px] top-[-63.75px] w-[401.389px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/a0d1a.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/a0d1a.png" />
             </div>
             <div className="absolute bg-[var(--sca-magenta,#b70569)] h-[77.917px] left-0 mix-blend-color opacity-60 top-0 w-[73.194px]" />
             <div className="absolute bg-[var(--sca-blush,#ffb8e0)] h-[77.917px] left-0 mix-blend-multiply top-0 w-[73.194px]" />
             <div className="absolute bg-gradient-to-l from-1/2 from-[rgba(255,255,255,0)] h-[77.917px] left-0 to-[rgba(255,255,255,0.85)] top-0 w-[73.194px]" />
           </div>
           <div className="absolute h-[406.111px] left-0 top-0 w-[340px]">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/57419.svg" />
+             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/57419.svg" />
           </div>
           <div className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-light font-light leading-[0] left-[28.33px] text-[20.778px] text-[color:var(--sca-velvet,#5c0335)] top-[25.97px] tracking-[-0.6233px] whitespace-nowrap">
             <p className="mb-0">
@@ -583,21 +583,21 @@ export default function ScaThumb() {
           <div className="absolute bg-[var(--sca-white,white)] border-[rgba(92,3,53,0.08)] border-r-[0.236px] border-solid border-t-[0.236px] h-[178.5px] left-[-9.21px] overflow-clip top-[159.37px] w-[282.153px]">
             <div className="absolute h-[70.833px] left-[169.41px] top-[-0.24px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/509dd.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/509dd.svg" />
               </div>
             </div>
             <div className="absolute h-0 left-0 top-[70.6px] w-[282.153px]">
               <div className="absolute inset-[-0.12px_0]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/22437.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/22437.svg" />
               </div>
             </div>
             <div className="absolute h-[70.833px] left-[169.41px] top-[-0.24px] w-[112.743px]">
               <div className="absolute inset-[-0.14%_0]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/9df36.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/9df36.svg" />
               </div>
             </div>
             <div className="absolute h-[52.653px] left-0 top-[0.71px] w-[282.153px]">
-              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/22ed5.svg" />
+               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/22ed5.svg" />
             </div>
             <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[28.33px] text-[2.833px] text-[color:var(--sca-magenta,#b70569)] top-[10.39px] tracking-[0.2267px] whitespace-nowrap">
               ( WHAT WE DO )
@@ -617,7 +617,7 @@ export default function ScaThumb() {
                 Focused workshops on one stack or skill, led by women who use it daily.
               </p>
               <div className="absolute h-[73.667px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[66.662px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/599c5.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/599c5.png" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.236px] border-[rgba(92,3,53,0.06)] border-solid h-[110.972px] left-[112px] overflow-clip rounded-[0.944px] top-[62.81px] w-[77.995px]">
@@ -626,7 +626,7 @@ export default function ScaThumb() {
               </p>
               <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-normal font-normal leading-[1.5] left-[5.43px] text-[3.542px] text-[color:var(--sca-grape,#7d355d)] top-[14.88px] w-[66.662px]">{`Our yearly International Women's Day gathering of talks, panels and people.`}</p>
               <div className="absolute h-[73.667px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[66.662px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/c1a3d.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/c1a3d.png" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.236px] border-[rgba(92,3,53,0.06)] border-solid h-[110.972px] left-[195.66px] overflow-clip rounded-[0.944px] top-[62.81px] w-[77.995px]">
@@ -635,7 +635,7 @@ export default function ScaThumb() {
                 Sessions on landing roles, negotiating pay and managing what you earn.
               </p>
               <div className="absolute h-[73.667px] left-[5.43px] rounded-[0.472px] top-[31.4px] w-[66.662px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/be3c8.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[0.472px] size-full" src="/images/works/row5/be3c8.png" />
               </div>
             </div>
           </div>
@@ -643,7 +643,7 @@ export default function ScaThumb() {
         <div className="bg-[#f6e4ec] h-[196.917px] overflow-clip relative shrink-0 w-[340px]">
           <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-[#f6e4ec] h-[196.917px] left-1/2 top-1/2 w-[340px]" />
           <div className="absolute h-[196.917px] left-0 top-0 w-[340px]">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/2e28a.svg" />
+             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/2e28a.svg" />
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[28.33px] text-[2.833px] text-[color:var(--sca-magenta,#b70569)] top-[15.35px] tracking-[0.2267px] whitespace-nowrap">
             ( IMPACT )
@@ -658,7 +658,7 @@ export default function ScaThumb() {
           <div className="absolute bg-[#c41c54] h-[99.167px] left-[26.92px] overflow-clip rounded-[4.722px] top-[76.74px] w-[66.583px]">
             <div className="absolute h-[88.778px] left-0 top-[10.63px] w-[66.583px]">
               <div aria-hidden className="absolute inset-0 pointer-events-none">
-                <img alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/dae67.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/dae67.png" />
                 <div className="absolute bg-gradient-to-b from-[#c41c54] inset-0 to-[24%] to-[rgba(196,28,84,0)]" />
               </div>
             </div>
@@ -675,7 +675,7 @@ export default function ScaThumb() {
           <div className="absolute bg-[#c41c54] h-[99.167px] left-[100.11px] overflow-clip rounded-[4.722px] top-[76.74px] w-[66.583px]">
             <div className="absolute h-[88.778px] left-0 top-[10.39px] w-[66.583px]">
               <div aria-hidden className="absolute inset-0 pointer-events-none">
-                <img alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/bacdb.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/bacdb.png" />
                 <div className="absolute bg-gradient-to-b from-[#c41c54] inset-0 to-[24%] to-[rgba(196,28,84,0)]" />
               </div>
             </div>
@@ -692,7 +692,7 @@ export default function ScaThumb() {
           <div className="absolute bg-[#c41c54] h-[99.167px] left-[173.31px] overflow-clip rounded-[4.722px] top-[76.74px] w-[66.583px]">
             <div className="absolute h-[88.778px] left-0 top-[10.39px] w-[66.583px]">
               <div aria-hidden className="absolute inset-0 pointer-events-none">
-                <img alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/2463d.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/2463d.png" />
                 <div className="absolute bg-gradient-to-b from-[#c41c54] inset-0 to-[24%] to-[rgba(196,28,84,0)]" />
               </div>
             </div>
@@ -709,7 +709,7 @@ export default function ScaThumb() {
           <div className="absolute bg-[#c41c54] h-[99.167px] left-[246.5px] overflow-clip rounded-[4.722px] top-[76.74px] w-[66.583px]">
             <div className="absolute h-[88.778px] left-0 top-[12.75px] w-[66.583px]">
               <div aria-hidden className="absolute inset-0 pointer-events-none">
-                <img alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/8746f.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute max-w-none object-cover size-full" src="/images/works/row5/8746f.png" />
                 <div className="absolute bg-gradient-to-b from-[#c41c54] inset-0 to-[24%] to-[rgba(196,28,84,0)]" />
               </div>
             </div>
@@ -914,116 +914,116 @@ export default function ScaThumb() {
             <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[-9.44px] opacity-4 text-[15.111px] text-[color:var(--sca-velvet,#5c0335)] top-[122.78px] tracking-[-0.3022px] whitespace-pre">{`learn  ·  build  ·  lead  ·  belong  ·  learn  ·  build  ·  lead  ·  belong`}</p>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[37.778px] left-[23.61px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[23.61px] rounded-[3.306px] top-[31.64px] w-[26.444px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/8345f.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/8345f.png" />
             </div>
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[23.61px] overflow-clip rounded-[3.306px] top-[70.36px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[-1.89px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/25dd6.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/25dd6.png" />
               </div>
             </div>
             <div className="absolute h-[44.389px] left-[36.83px] top-[107.19px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[25.972px] left-[53.36px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-citrine,#fff88f)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[53.36px] overflow-clip rounded-[3.306px] top-[19.83px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/c7220.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/c7220.png" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-blush,#ffb8e0)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[53.36px] overflow-clip rounded-[3.306px] top-[58.56px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f111a.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f111a.png" />
               </div>
             </div>
             <div className="absolute h-[53.833px] left-[66.58px] top-[95.39px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/096eb.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/096eb.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[42.5px] left-[83.11px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[83.11px] overflow-clip rounded-[3.306px] top-[36.36px] w-[26.444px]">
               <div className="absolute h-[83.635px] left-[-2.36px] top-[1.89px] w-[33.056px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/21feb.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/21feb.png" />
               </div>
             </div>
             <div className="absolute h-[63.278px] left-[96.33px] top-[73.19px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[24.556px] left-[112.86px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[112.86px] overflow-clip rounded-[3.306px] top-[18.42px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/d037f.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/d037f.png" />
               </div>
             </div>
             <div className="absolute h-[44.389px] left-[126.08px] top-[55.25px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[34.944px] left-[142.61px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-blush,#ffb8e0)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[142.61px] overflow-clip rounded-[3.306px] top-[28.81px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f6704.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f6704.png" />
               </div>
             </div>
             <div className="absolute h-[53.833px] left-[155.83px] top-[65.64px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/2af39.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/2af39.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[24.556px] left-[172.36px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[172.36px] rounded-[3.306px] top-[18.42px] w-[26.444px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/edcd5.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/edcd5.png" />
             </div>
             <div className="absolute h-[63.278px] left-[185.58px] top-[55.25px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[42.5px] left-[202.11px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-citrine,#fff88f)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[202.11px] overflow-clip rounded-[3.306px] top-[36.36px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/50951.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/50951.png" />
               </div>
             </div>
             <div className="absolute h-[44.389px] left-[215.33px] top-[73.19px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/79fdc.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[25.972px] left-[231.86px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute bg-[var(--sca-blush,#ffb8e0)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[231.86px] overflow-clip rounded-[3.306px] top-[19.83px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/ac8b9.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/ac8b9.png" />
               </div>
             </div>
             <div className="absolute h-[53.833px] left-[245.08px] top-[95.39px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/096eb.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/096eb.svg" />
               </div>
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(244,239,236,0.25)] h-[37.778px] left-[261.61px] rounded-[3.306px] to-[rgba(244,239,236,0.9)] top-[-9.44px] w-[26.444px]" />
             <div className="absolute border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[261.61px] rounded-[3.306px] top-[31.64px] w-[26.444px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/40cf4.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/40cf4.png" />
             </div>
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[35.417px] left-[261.61px] overflow-clip rounded-[3.306px] top-[70.36px] w-[26.444px]">
               <div className="absolute h-[70.253px] left-[-1.13px] top-[2.83px] w-[27.767px]">
-                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f25f9.png" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f25f9.png" />
               </div>
             </div>
             <div className="absolute h-[63.278px] left-[274.83px] top-[107.19px] w-0">
               <div className="absolute inset-[0_-0.12px]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/c17cd.svg" />
               </div>
             </div>
             <div className="absolute flex h-[40.594px] items-center justify-center left-[228.53px] top-[58.56px] w-[31.785px]">
               <div className="flex-none rotate-5">
                 <div className="border-[0.472px] border-[rgba(255,255,255,0.9)] border-solid h-[38.25px] relative rounded-[3.306px] shadow-[0px_3.778px_6.611px_-1.417px_rgba(92,3,53,0.22)] w-[28.56px]">
-                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/cd256.png" />
+                   <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.306px] size-full" src="/images/works/row5/cd256.png" />
                 </div>
               </div>
             </div>
@@ -1099,47 +1099,47 @@ export default function ScaThumb() {
         <div className="bg-[var(--sca-white,white)] h-[223.833px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[70.833px] left-[-23.61px] top-[-47.22px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[-11.81px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[23.61px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[59.03px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[94.44px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[129.86px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[165.28px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[200.69px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <div className="absolute h-[70.833px] left-[-23.61px] top-[236.11px] w-[391.944px]">
             <div className="absolute inset-[-0.17%_0_-0.16%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/4e74f.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[28.33px] text-[2.833px] text-[color:var(--sca-magenta,#b70569)] top-[9.44px] tracking-[0.2267px] whitespace-nowrap">
@@ -1163,12 +1163,12 @@ export default function ScaThumb() {
           </div>
           <div className="absolute h-[78.018px] left-[-9.44px] top-[105.89px] w-[363.611px]">
             <div className="absolute inset-[-12.71%_-1.3%_-18.76%_-1.3%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/50799.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/50799.svg" />
             </div>
           </div>
           <div className="absolute h-[78.018px] left-[-9.44px] top-[105.89px] w-[363.611px]">
             <div className="absolute inset-[-0.43%_0_-0.42%_0]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/35551.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/35551.svg" />
             </div>
           </div>
           <div className="absolute bg-[var(--sca-white,white)] content-stretch flex gap-[3.778px] items-center left-[24.67px] overflow-clip pl-[3.778px] pr-[5.667px] py-[3.778px] rounded-[3.306px] shadow-[0px_2.833px_6.611px_-1.417px_rgba(92,3,53,0.12)] top-[191.72px]">
@@ -1185,7 +1185,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[55.25px] size-[12.278px] top-[170.94px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/f565f.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/f565f.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[59.26px] text-[3.778px] text-[color:var(--sca-white,white)] top-[174.84px] whitespace-nowrap">
@@ -1207,7 +1207,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[93.03px] size-[12.278px] top-[100.11px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/39a8b.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/39a8b.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[96.81px] text-[3.778px] text-[color:var(--sca-white,white)] top-[104.01px] whitespace-nowrap">
@@ -1229,7 +1229,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[135.53px] size-[12.278px] top-[156.78px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/e808e.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/e808e.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[139.31px] text-[3.778px] text-[color:var(--sca-white,white)] top-[160.67px] whitespace-nowrap">
@@ -1253,7 +1253,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[196.92px] size-[12.278px] top-[170.94px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/beaf5.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/beaf5.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[200.58px] text-[3.778px] text-[color:var(--sca-velvet,#5c0335)] top-[174.84px] whitespace-nowrap">
@@ -1277,7 +1277,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[239.42px] size-[12.278px] top-[104.83px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" src="/images/works/row5/9b9b8.svg" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/9b9b8.svg" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[243.19px] text-[3.778px] text-[color:var(--sca-velvet,#5c0335)] top-[108.73px] whitespace-nowrap">
@@ -1300,7 +1300,7 @@ export default function ScaThumb() {
           </div>
           <div className="absolute left-[291.36px] size-[12.278px] top-[133.17px]">
             <div className="absolute inset-[-11.54%_-19.23%_-26.92%_-19.23%]">
-              <img alt="" className="block max-w-none size-full" height="17" src="/images/works/row5/67b00.png" width="17" />
+               <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" height="17" src="/images/works/row5/67b00.png" width="17" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[295.14px] text-[3.778px] text-[color:var(--sca-magenta,#b70569)] top-[137.06px] whitespace-nowrap">
@@ -1309,7 +1309,7 @@ export default function ScaThumb() {
         </div>
         <div className="bg-[var(--sca-white,white)] h-[306.708px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[330.556px] left-0 top-[-13.93px] w-[340px]">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e2958.svg" />
+             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e2958.svg" />
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-medium font-medium leading-[normal] left-[155.95px] text-[2.833px] text-[color:var(--sca-magenta,#b70569)] top-[12.04px] tracking-[0.2267px] whitespace-nowrap">
             ( OUR PARTNERS )
@@ -1337,42 +1337,42 @@ export default function ScaThumb() {
           <div className="absolute h-[330.556px] left-0 overflow-clip top-[-13.93px] w-[340px]">
             <div className="absolute h-[12.396px] left-[42.5px] top-[207.78px] w-[127.5px]">
               <div className="absolute inset-[-4.37%_-0.18%_-4.76%_-0.18%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/b07b9.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/b07b9.svg" />
               </div>
             </div>
             <div className="absolute h-[70.144px] left-[141.56px] top-[137.63px] w-[22.67px]">
               <div className="absolute inset-[-0.33%_-1.62%_-0.66%_-2.56%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/8d7c1.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/8d7c1.svg" />
               </div>
             </div>
             <div className="absolute h-[47.409px] left-[75.25px] top-[160.38px] w-[94.751px]">
               <div className="absolute inset-[-0.73%_0_-1.23%_-0.5%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/f0db8.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/f0db8.svg" />
               </div>
             </div>
             <div className="absolute h-[61.343px] left-[170px] top-[146.43px] w-[63.75px]">
               <div className="absolute inset-[-0.94%_-0.19%_-0.24%_-0.9%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/b208d.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/b208d.svg" />
               </div>
             </div>
             <div className="absolute h-[29.255px] left-[170px] top-[199.61px] w-[118.216px]">
               <div className="absolute inset-[-2%_-0.3%_-1.61%_-0.1%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/8e554.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/8e554.svg" />
               </div>
             </div>
             <div className="absolute h-[27.51px] left-[170px] top-[174.62px] w-[119.811px]">
               <div className="absolute inset-[-2.14%_-0.11%_-1.74%_-0.29%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/86eb8.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/86eb8.svg" />
               </div>
             </div>
             <div className="absolute h-[36.451px] left-[59.58px] top-[207.78px] w-[110.418px]">
               <div className="absolute inset-[-1.18%_-0.37%_-1.62%_0]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/f998a.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/f998a.svg" />
               </div>
             </div>
             <div className="absolute h-[64.931px] left-[170px] top-[207.78px] w-[19.604px]">
               <div className="absolute inset-[-0.62%_-3.01%_-0.44%_-2.2%]">
-                <img alt="" className="block max-w-none size-full" src="/images/works/row5/5ad8f.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" src="/images/works/row5/5ad8f.svg" />
               </div>
             </div>
             <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[normal] left-[35.77px] text-[3.306px] text-[rgba(92,3,53,0.6)] top-[221px] whitespace-nowrap">
@@ -1438,7 +1438,7 @@ export default function ScaThumb() {
             </div>
             <div className="absolute bg-[var(--sca-velvet,#5c0335)] content-stretch flex items-center justify-center left-[31.64px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[196.92px]">
               <div className="relative shrink-0 size-[8.028px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e6cb2.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e6cb2.svg" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-citrine,#fff88f)] content-stretch flex items-center justify-center left-[141.39px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[126.77px]">
@@ -1449,7 +1449,7 @@ export default function ScaThumb() {
             </div>
             <div className="absolute bg-[var(--sca-blush,#ffb8e0)] content-stretch flex items-center justify-center left-[64.39px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[149.52px]">
               <div className="relative shrink-0 size-[8.028px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/41ef5.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/41ef5.svg" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-grape,#7d355d)] content-stretch flex items-center justify-center left-[222.89px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[135.57px]">
@@ -1459,12 +1459,12 @@ export default function ScaThumb() {
             </div>
             <div className="absolute bg-[var(--sca-cloud,#f4efec)] border-[0.236px] border-[rgba(92,3,53,0.1)] border-solid content-stretch flex items-center justify-center left-[277.35px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[223.45px]">
               <div className="relative shrink-0 size-[8.028px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/658b1.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/658b1.svg" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-magenta,#b70569)] content-stretch flex items-center justify-center left-[278.95px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[172.69px]">
               <div className="relative shrink-0 size-[8.028px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/796fa.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/796fa.svg" />
               </div>
             </div>
             <div className="absolute bg-[var(--sca-white,white)] border-[0.236px] border-[rgba(92,3,53,0.1)] border-solid content-stretch flex items-center justify-center left-[48.72px] overflow-clip rounded-[2.361px] shadow-[0px_2.361px_5.667px_-0.944px_rgba(92,3,53,0.12)] size-[21.722px] top-[232.33px]">
@@ -1480,21 +1480,21 @@ export default function ScaThumb() {
               </p>
             </div>
             <div className="absolute left-[146.39px] size-[47.222px] top-[184.17px]">
-              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/849a7.svg" />
+               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/849a7.svg" />
             </div>
             <div className="absolute left-[152.29px] size-[35.417px] top-[190.07px]">
               <div className="absolute inset-[-6.67%_-13.33%_-20%_-13.33%]">
-                <img alt="" className="block max-w-none size-full" height="44.861" src="/images/works/row5/e4c0c.png" width="44.861" />
+                 <img loading="lazy" decoding="async" alt="" className="block max-w-none size-full" height="44.861" src="/images/works/row5/e4c0c.png" width="44.861" />
               </div>
             </div>
           </div>
         </div>
         <div className="bg-[var(--sca-white,white)] h-[246.5px] overflow-clip relative shrink-0 w-[340px]">
           <div className="absolute h-[290.417px] left-0 top-0 w-[340px]">
-            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6aae4.svg" />
+             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/6aae4.svg" />
           </div>
           <div className="absolute left-[160.08px] size-[19.833px] top-[3.31px]">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f7c80.png" />
+             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/f7c80.png" />
           </div>
           <div className="absolute bg-[var(--sca-citrine,#fff88f)] content-stretch flex gap-[110.736px] items-center left-[15.58px] overflow-clip px-[15.111px] py-[7.319px] rounded-[8.5px] top-[32.58px]">
             <div className="content-stretch flex flex-col gap-[5.667px] items-start relative shrink-0 w-[106.486px]">
@@ -1509,16 +1509,16 @@ export default function ScaThumb() {
               <div className="content-stretch flex items-center relative shrink-0 w-full">
                 <div className="h-[11.333px] relative shrink-0 w-[40.139px]">
                   <div className="absolute left-0 size-[11.333px] top-0">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/7ae75.png" width="11.333" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/7ae75.png" width="11.333" />
                   </div>
                   <div className="absolute left-[8.03px] size-[11.333px] top-0">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/f9294.png" width="11.333" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/f9294.png" width="11.333" />
                   </div>
                   <div className="absolute left-[16.05px] size-[11.333px] top-0">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/2412a.png" width="11.333" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/2412a.png" width="11.333" />
                   </div>
                   <div className="absolute left-[24.08px] size-[11.333px] top-0">
-                    <img alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/7a431.png" width="11.333" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="11.333" src="/images/works/row5/7a431.png" width="11.333" />
                   </div>
                 </div>
                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold font-semibold leading-[1.3] relative shrink-0 text-[3.778px] text-[color:var(--sca-velvet,#5c0335)] whitespace-nowrap">
@@ -1539,7 +1539,7 @@ export default function ScaThumb() {
               </div>
             </div>
             <div className="h-[57.139px] relative rounded-[4.434px] shrink-0 w-[61.389px]">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[4.434px] size-full" src="/images/works/row5/6a1c9.png" />
+               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[4.434px] size-full" src="/images/works/row5/6a1c9.png" />
             </div>
           </div>
           <p className="[word-break:break-word] absolute font-[family-name:var(--font-figtree)] font-normal font-normal leading-[1.55] left-[29.75px] text-[3.778px] text-[rgba(255,255,255,0.82)] top-[116.64px] w-[77.917px]">
@@ -1551,7 +1551,7 @@ export default function ScaThumb() {
           <div className="absolute content-start flex flex-wrap gap-[2.3611111640930176px_2.361px] items-start left-[29.75px] overflow-clip top-[151.58px] w-[94.444px]">
             <div className="bg-[rgba(255,255,255,0.08)] border-[0.236px] border-[rgba(255,255,255,0.18)] border-solid content-stretch flex gap-[1.889px] items-center overflow-clip pl-[2.833px] pr-[3.306px] py-[1.889px] relative rounded-[235.875px] shrink-0">
               <div className="relative shrink-0 size-[3.778px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/b192a.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/b192a.svg" />
               </div>
               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium font-medium leading-[1.2] relative shrink-0 text-[3.306px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                 @SCALagosChapter
@@ -1559,7 +1559,7 @@ export default function ScaThumb() {
             </div>
             <div className="bg-[rgba(255,255,255,0.08)] border-[0.236px] border-[rgba(255,255,255,0.18)] border-solid content-stretch flex gap-[1.889px] items-center overflow-clip pl-[2.833px] pr-[3.306px] py-[1.889px] relative rounded-[235.875px] shrink-0">
               <div className="relative shrink-0 size-[3.778px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/33ecc.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/33ecc.svg" />
               </div>
               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium font-medium leading-[1.2] relative shrink-0 text-[3.306px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                 @SCALagosChapter
@@ -1567,7 +1567,7 @@ export default function ScaThumb() {
             </div>
             <div className="bg-[rgba(255,255,255,0.08)] border-[0.236px] border-[rgba(255,255,255,0.18)] border-solid content-stretch flex gap-[1.889px] items-center overflow-clip pl-[2.833px] pr-[3.306px] py-[1.889px] relative rounded-[235.875px] shrink-0">
               <div className="relative shrink-0 size-[3.778px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/32ec3.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/32ec3.svg" />
               </div>
               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium font-medium leading-[1.2] relative shrink-0 text-[3.306px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                 @SCALagosChapter
@@ -1575,7 +1575,7 @@ export default function ScaThumb() {
             </div>
             <div className="bg-[rgba(255,255,255,0.08)] border-[0.236px] border-[rgba(255,255,255,0.18)] border-solid content-stretch flex gap-[1.889px] items-center overflow-clip pl-[2.833px] pr-[3.306px] py-[1.889px] relative rounded-[235.875px] shrink-0">
               <div className="relative shrink-0 size-[3.778px]">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e84e6.svg" />
+                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row5/e84e6.svg" />
               </div>
               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium font-medium leading-[1.2] relative shrink-0 text-[3.306px] text-[color:var(--sca-white,white)] whitespace-nowrap">
                 @SCALagosChapter
