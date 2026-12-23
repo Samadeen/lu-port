@@ -37,7 +37,7 @@ export default function LemmeThumb() {
         </div>
         <div className="bg-white h-[168px] overflow-clip relative shrink-0 w-full">
           <div className="absolute left-[-8px] size-[256px] top-[-38px]">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/68aa4.png" />
+             <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row5/68aa4.png" />
           </div>
         </div>
         <div className="bg-[#efe6f8] content-stretch flex flex-col gap-[8px] items-start overflow-clip p-[16px] relative shrink-0 w-full">
@@ -120,7 +120,7 @@ function ProductTile({ src, title, copy }: { src: string; title: string; copy: s
       <div className="h-[80px] relative rounded-[5.6px] shrink-0 w-[89.6px]">
         <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[5.6px]">
           <div className="absolute bg-[#f6f0fb] inset-0 rounded-[5.6px]" />
-          <img alt="" className="absolute max-w-none object-contain rounded-[5.6px] size-full" src={src} />
+           <img loading="lazy" decoding="async" alt="" className="absolute max-w-none object-contain rounded-[5.6px] size-full" src={src} />
         </div>
       </div>
       <p className="[word-break:break-word] font-[family-name:var(--font-fraunces)] font-semibold leading-[normal] min-w-full relative shrink-0 text-[#1e1424] text-[8px] w-[min-content]" style={fraunces}>
