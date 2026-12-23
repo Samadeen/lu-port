@@ -11,7 +11,7 @@ export default function DogearThumb() {
                     </p>
                     <div className="h-[4.851px] overflow-clip relative shrink-0 w-[24.627px]">
                       <div className="absolute inset-[0_1.52%_0_0]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/0f041.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/0f041.svg" />
                       </div>
                     </div>
                   </div>
@@ -19,7 +19,7 @@ export default function DogearThumb() {
                   <div className="content-stretch flex items-center justify-between overflow-clip px-[7.463px] py-[2.239px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[2.612px] items-center overflow-clip relative shrink-0">
                       <div className="h-[7.836px] relative shrink-0 w-[6.343px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/89307.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/89307.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-newsreader)] font-medium leading-[1.2] relative shrink-0 text-[9.328px] text-[color:var(--text\/ink,#1c1b19)] text-left tracking-[-0.0187px] whitespace-nowrap">
                         Dogear
@@ -28,11 +28,11 @@ export default function DogearThumb() {
                     <div className="content-stretch flex gap-[3.731px] items-center overflow-clip relative shrink-0">
                       <div className="bg-[var(--bg\/mist,#f0eee8)] content-stretch flex items-center justify-center overflow-clip relative rounded-[7.463px] shrink-0 size-[14.925px]">
                         <div className="relative shrink-0 size-[7.463px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/8523e.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/8523e.svg" />
                         </div>
                       </div>
                       <div className="relative shrink-0 size-[14.925px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c3767.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c3767.svg" />
                       </div>
                     </div>
                   </div>
@@ -48,7 +48,7 @@ export default function DogearThumb() {
                     <div className="bg-[var(--bg\/card,white)] border-[0.373px] border-[var(--line\/default,#ece9e2)] border-solid content-stretch flex flex-[1_0_0] gap-[5.97px] items-center min-w-px overflow-clip pl-[5.224px] pr-[6.716px] py-[5.224px] relative rounded-[7.463px]">
                       <div className="bg-[#efe6d3] h-[39.179px] overflow-clip relative rounded-bl-[0.435px] rounded-br-[0.871px] rounded-tl-[0.435px] rounded-tr-[0.871px] shadow-[0px_0.218px_0.653px_0px_rgba(31,26,15,0.18),0px_1.306px_2.612px_-0.871px_rgba(31,26,15,0.35)] shrink-0 w-[26.119px]">
                         <div className="absolute h-[39.179px] left-0 top-0 w-[26.119px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/2585a.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/2585a.svg" />
                         </div>
                         <p className="-translate-x-1/2 [word-break:break-word] absolute font-[family-name:var(--font-newsreader)] font-normal italic leading-none left-[13.06px] text-[#6e1e28] text-[3.265px] text-center top-[4.79px] w-[20.896px]">
                           Pride and Prejudice
@@ -76,7 +76,7 @@ export default function DogearThumb() {
                       </div>
                       <div className="bg-[var(--accent\/wine,#6e1e28)] content-stretch flex items-center justify-center overflow-clip relative rounded-[8.209px] shrink-0 size-[16.418px]">
                         <div className="relative shrink-0 size-[6.716px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/58663.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/58663.svg" />
                         </div>
                       </div>
                     </div>
@@ -126,7 +126,7 @@ export default function DogearThumb() {
                       <div className="content-stretch flex flex-col gap-[2.985px] items-start overflow-clip relative shrink-0">
                         <div className="bg-[#afbba1] h-[58.209px] overflow-clip relative rounded-bl-[0.647px] rounded-br-[1.294px] rounded-tl-[0.647px] rounded-tr-[1.294px] shadow-[0px_0.323px_0.97px_0px_rgba(31,26,15,0.18),0px_1.94px_3.881px_-1.294px_rgba(31,26,15,0.35)] shrink-0 w-[38.806px]">
                           <div className="absolute h-[58.209px] left-0 top-0 w-[38.806px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ada68.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ada68.svg" />
                           </div>
                           <p className="-translate-x-1/2 [word-break:break-word] absolute font-[family-name:var(--font-newsreader)] font-medium leading-none left-[19.4px] text-[#1f2a1c] text-[4.851px] text-center top-[7.11px] w-[31.045px]">
                             The Salt Road
@@ -146,7 +146,7 @@ export default function DogearThumb() {
                       <div className="content-stretch flex flex-col gap-[2.985px] items-start overflow-clip relative shrink-0">
                         <div className="bg-[#17161a] h-[58.209px] overflow-clip relative rounded-bl-[0.647px] rounded-br-[1.294px] rounded-tl-[0.647px] rounded-tr-[1.294px] shadow-[0px_0.323px_0.97px_0px_rgba(31,26,15,0.18),0px_1.94px_3.881px_-1.294px_rgba(31,26,15,0.35)] shrink-0 w-[38.806px]">
                           <div className="absolute h-[58.209px] left-0 top-0 w-[38.806px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/92a12.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/92a12.svg" />
                           </div>
                           <p className="-translate-x-1/2 [word-break:break-word] absolute font-[family-name:var(--font-newsreader)] font-normal italic leading-none left-[19.4px] text-[#f2c46b] text-[4.851px] text-center top-[7.11px] w-[31.045px]">
                             Night Market
@@ -169,7 +169,7 @@ export default function DogearThumb() {
                             <div className="absolute flex inset-[37.01%_26.3%_20.99%_26.02%] items-center justify-center" style={{ containerType: "size" }}>
                               <div className="-rotate-8 flex-none h-[hypot(16.9286cqw,91.164cqh)] w-[hypot(83.0714cqw,-8.83604cqh)]">
                                 <div className="relative size-full">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/37b47.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/37b47.svg" />
                                 </div>
                               </div>
                             </div>
@@ -194,7 +194,7 @@ export default function DogearThumb() {
                   <div className="absolute backdrop-blur-[3.731px] bg-[var(--bg\/paper,#fbfaf7)] border-[var(--line\/default,#ece9e2)] border-solid border-t-[0.373px] content-stretch flex h-[41px] items-start justify-between left-0 overflow-clip pb-[11.194px] pt-[3.731px] px-[10.448px] top-[294.78px] w-[150px]">
                     <div className="content-stretch flex flex-col gap-[1.493px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.955px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c52a6.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c52a6.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-semibold leading-[1.35] not-italic relative shrink-0 text-[3.918px] text-[color:var(--accent\/wine,#6e1e28)] text-left whitespace-nowrap">
                         Home
@@ -202,7 +202,7 @@ export default function DogearThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.493px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.955px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/cc260.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/cc260.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium leading-[1.35] not-italic relative shrink-0 text-[3.918px] text-[color:var(--text\/subtle,#8c887f)] text-left whitespace-nowrap">
                         Discover
@@ -210,7 +210,7 @@ export default function DogearThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.493px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.955px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c5e8f.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c5e8f.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium leading-[1.35] not-italic relative shrink-0 text-[3.918px] text-[color:var(--text\/subtle,#8c887f)] text-left whitespace-nowrap">
                         Search
@@ -218,7 +218,7 @@ export default function DogearThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.493px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.955px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b763d.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b763d.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-inter)] font-medium leading-[1.35] not-italic relative shrink-0 text-[3.918px] text-[color:var(--text\/subtle,#8c887f)] text-left whitespace-nowrap">
                         My books
