@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { ROUTES } from "@/src/constants";
+import Link from 'next/link';
+import { ROUTES } from '@/src/constants';
 
 export default function AlaweeBackLink() {
   return (
@@ -7,9 +7,10 @@ export default function AlaweeBackLink() {
       <div className="mx-auto w-full max-w-[1280px]">
         <Link
           href={ROUTES.work}
-          className="text-[15px] font-bold leading-none text-[#5e5954] transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#c2363c]"
+          className="text-[15px] flex items-center gap-2 font-bold leading-none text-[#5e5954] transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#c2363c]"
         >
-          ← Back to all work
+          <p>←</p>
+          <p>Back to all work</p>
         </Link>
       </div>
     </div>
