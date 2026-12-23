@@ -8,7 +8,7 @@ export default function BatonThumb() {
                   <div className="absolute bg-[#eceee8] content-stretch flex flex-col gap-[0.944px] h-[241.778px] items-start left-0 pb-[4.722px] pt-[5.667px] px-[3.306px] top-0 w-[56.667px]">
                     <div className="content-stretch flex gap-[2.361px] items-center overflow-clip px-[1.889px] relative shrink-0 w-full">
                       <div className="relative shrink-0 size-[6.611px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/4e56e.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/4e56e.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-bold leading-[normal] relative shrink-0 text-[#15171a] text-[4.722px] text-left whitespace-nowrap">
                         Baton
@@ -28,7 +28,7 @@ export default function BatonThumb() {
                     <div className="h-[2.833px] relative shrink-0 w-[2.361px]" />
                     <div className="bg-white content-stretch flex gap-[2.361px] items-center overflow-clip px-[2.361px] py-[2.125px] relative rounded-[1.889px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[4.25px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ec86c.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ec86c.svg" />
                       </div>
                       <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-figtree)] font-medium leading-[normal] min-w-px relative text-[#15171a] text-[3.306px] text-left">
                         Handovers
@@ -41,7 +41,7 @@ export default function BatonThumb() {
                     </div>
                     <div className="content-stretch flex gap-[2.361px] items-center overflow-clip px-[2.361px] py-[2.125px] relative rounded-[1.889px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[4.25px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/e3b42.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/e3b42.svg" />
                       </div>
                       <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-figtree)] font-medium leading-[normal] min-w-px relative text-[#5c6066] text-[3.306px] text-left">
                         Taking over
@@ -49,7 +49,7 @@ export default function BatonThumb() {
                     </div>
                     <div className="content-stretch flex gap-[2.361px] items-center overflow-clip px-[2.361px] py-[2.125px] relative rounded-[1.889px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[4.25px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/9ebcf.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/9ebcf.svg" />
                       </div>
                       <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-figtree)] font-medium leading-[normal] min-w-px relative text-[#5c6066] text-[3.306px] text-left">
                         Access
@@ -62,7 +62,7 @@ export default function BatonThumb() {
                     </div>
                     <div className="content-stretch flex gap-[2.361px] items-center overflow-clip px-[2.361px] py-[2.125px] relative rounded-[1.889px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[4.25px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/d1051.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/d1051.svg" />
                       </div>
                       <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-figtree)] font-medium leading-[normal] min-w-px relative text-[#5c6066] text-[3.306px] text-left">
                         Archive
@@ -71,7 +71,7 @@ export default function BatonThumb() {
                     <div className="flex-[1_0_0] min-h-px relative w-full" />
                     <div className="content-stretch flex gap-[2.361px] items-center overflow-clip px-[2.361px] py-[2.125px] relative rounded-[1.889px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[4.25px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/339b7.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/339b7.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#5c6066] text-[3.306px] text-left whitespace-nowrap">
                         Settings
@@ -79,7 +79,7 @@ export default function BatonThumb() {
                     </div>
                     <div className="bg-white content-stretch flex gap-[2.361px] items-center overflow-clip p-[2.361px] relative rounded-[2.361px] shrink-0 w-full">
                       <div className="relative shrink-0 size-[7.556px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.556" src="/images/works/row3/b7d3f.png" width="7.556" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.556" src="/images/works/row3/b7d3f.png" width="7.556" />
                       </div>
                       <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col items-start leading-[normal] min-w-px overflow-clip relative text-left whitespace-nowrap">
                         <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -95,7 +95,7 @@ export default function BatonThumb() {
                     <div className="content-stretch flex flex-col gap-[2.361px] items-start overflow-clip relative shrink-0 w-full">
                       <div className="content-stretch flex gap-[1.417px] items-center relative shrink-0">
                         <div className="relative shrink-0 size-[3.306px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/da8cf.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/da8cf.svg" />
                         </div>
                         <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#5c6066] text-[3.069px] text-left whitespace-nowrap">
                           Handovers
@@ -103,7 +103,7 @@ export default function BatonThumb() {
                       </div>
                       <div className="content-stretch flex gap-[3.306px] items-center relative shrink-0 w-full">
                         <div className="relative shrink-0 size-[13.222px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" height="13.222" src="/images/works/row3/db874.png" width="13.222" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="13.222" src="/images/works/row3/db874.png" width="13.222" />
                         </div>
                         <div className="content-stretch flex flex-[1_0_0] flex-col gap-[0.944px] items-start min-w-px relative">
                           <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-bold leading-[normal] relative shrink-0 text-[#15171a] text-[6.611px] text-left tracking-[-0.0661px] whitespace-nowrap">
@@ -115,7 +115,7 @@ export default function BatonThumb() {
                             </p>
                             <div className="bg-[#e2efe9] content-stretch flex gap-[1.181px] items-center px-[1.889px] py-[0.708px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[2.833px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/40b18.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/40b18.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#1d5c4a] text-[2.833px] text-left whitespace-nowrap">
                                 Open
@@ -173,7 +173,7 @@ export default function BatonThumb() {
                           <div className="content-stretch flex gap-[3.306px] items-start relative shrink-0 w-full">
                             <div className="bg-[#fcefd6] content-stretch flex items-center justify-center relative rounded-[2.833px] shrink-0 size-[10.389px]">
                               <div className="relative shrink-0 size-[4.722px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/2c214.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/2c214.svg" />
                               </div>
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.944px] items-start leading-[normal] min-w-px relative text-left">
@@ -235,7 +235,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex gap-[3.306px] items-center relative shrink-0">
                               <div className="content-stretch flex gap-[1.181px] items-center relative shrink-0">
                                 <div className="relative shrink-0 size-[1.889px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/06b48.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/06b48.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-normal leading-[normal] relative shrink-0 text-[#5c6066] text-[2.833px] text-left whitespace-nowrap">
                                   Accepted
@@ -243,7 +243,7 @@ export default function BatonThumb() {
                               </div>
                               <div className="content-stretch flex gap-[1.181px] items-center relative shrink-0">
                                 <div className="relative shrink-0 size-[1.889px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c5c2e.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c5c2e.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-normal leading-[normal] relative shrink-0 text-[#5c6066] text-[2.833px] text-left whitespace-nowrap">
                                   Not accepted yet
@@ -251,7 +251,7 @@ export default function BatonThumb() {
                               </div>
                               <div className="content-stretch flex gap-[1.181px] items-center relative shrink-0">
                                 <div className="relative shrink-0 size-[1.889px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/dec4b.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/dec4b.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-normal leading-[normal] relative shrink-0 text-[#5c6066] text-[2.833px] text-left whitespace-nowrap">
                                   No one
@@ -298,7 +298,7 @@ export default function BatonThumb() {
                             </p>
                             <div className="absolute bg-[#1f7a4c] h-[7.556px] left-[34.94px] opacity-50 top-[16.06px] w-[0.236px]" />
                             <div className="absolute left-[33.53px] size-[2.833px] top-[21.49px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/72562.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/72562.svg" />
                             </div>
                             <div className="absolute bg-[#e1f3e8] content-stretch flex items-center left-[33.06px] px-[1.653px] py-[0.708px] rounded-[1.417px] top-[11.33px]">
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold leading-[normal] relative shrink-0 text-[#1f7a4c] text-[2.597px] text-left whitespace-nowrap">
@@ -307,7 +307,7 @@ export default function BatonThumb() {
                             </div>
                             <div className="absolute bg-[#b42318] h-[11.333px] left-[71.33px] opacity-50 top-[12.28px] w-[0.236px]" />
                             <div className="absolute left-[69.91px] size-[2.833px] top-[21.49px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/714e4.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/714e4.svg" />
                             </div>
                             <div className="absolute bg-[#fdecea] content-stretch flex items-center left-[69.44px] px-[1.653px] py-[0.708px] rounded-[1.417px] top-[7.56px]">
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold leading-[normal] relative shrink-0 text-[#b42318] text-[2.597px] text-left whitespace-nowrap">
@@ -316,7 +316,7 @@ export default function BatonThumb() {
                             </div>
                             <div className="absolute bg-[#b87100] h-[7.556px] left-[90.31px] opacity-50 top-[16.06px] w-[0.236px]" />
                             <div className="absolute left-[88.9px] size-[2.833px] top-[21.49px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
                             </div>
                             <div className="absolute bg-[#fcefd6] content-stretch flex items-center left-[88.42px] px-[1.653px] py-[0.708px] rounded-[1.417px] top-[11.33px]">
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold leading-[normal] relative shrink-0 text-[#7a4b00] text-[2.597px] text-left whitespace-nowrap">
@@ -325,7 +325,7 @@ export default function BatonThumb() {
                             </div>
                             <div className="absolute bg-[#b87100] h-[11.333px] left-[121.95px] opacity-50 top-[12.28px] w-[0.236px]" />
                             <div className="absolute left-[120.53px] size-[2.833px] top-[21.49px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
                             </div>
                             <div className="absolute bg-[#fcefd6] content-stretch flex items-center left-[120.06px] px-[1.653px] py-[0.708px] rounded-[1.417px] top-[7.56px]">
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold leading-[normal] relative shrink-0 text-[#7a4b00] text-[2.597px] text-left whitespace-nowrap">
@@ -334,7 +334,7 @@ export default function BatonThumb() {
                             </div>
                             <div className="absolute bg-[#b87100] h-[7.556px] left-[161.5px] opacity-50 top-[16.06px] w-[0.236px]" />
                             <div className="absolute left-[160.08px] size-[2.833px] top-[21.49px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c7d1a.svg" />
                             </div>
                             <div className="absolute bg-[#fcefd6] content-stretch flex items-center left-[144.97px] px-[1.653px] py-[0.708px] rounded-[1.417px] top-[11.33px]">
                               <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-semibold leading-[normal] relative shrink-0 text-[#7a4b00] text-[2.597px] text-left whitespace-nowrap">
@@ -356,7 +356,7 @@ export default function BatonThumb() {
                           <div className="content-stretch flex gap-[3.306px] items-center px-[4.722px] py-[2.833px] relative shrink-0 w-full">
                             <div className="bg-[#fdecea] content-stretch flex items-center justify-center relative rounded-[2.361px] shrink-0 size-[8.028px]">
                               <div className="relative shrink-0 size-[3.778px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c2767.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/c2767.svg" />
                               </div>
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left">
@@ -377,7 +377,7 @@ export default function BatonThumb() {
                           <div className="content-stretch flex gap-[3.306px] items-center px-[4.722px] py-[2.833px] relative shrink-0 w-full">
                             <div className="bg-[#fcefd6] content-stretch flex items-center justify-center relative rounded-[2.361px] shrink-0 size-[8.028px]">
                               <div className="relative shrink-0 size-[3.778px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/13a6c.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/13a6c.svg" />
                               </div>
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left">
@@ -398,7 +398,7 @@ export default function BatonThumb() {
                           <div className="content-stretch flex gap-[3.306px] items-center px-[4.722px] py-[2.833px] relative shrink-0 w-full">
                             <div className="bg-[#fdecea] content-stretch flex items-center justify-center relative rounded-[2.361px] shrink-0 size-[8.028px]">
                               <div className="relative shrink-0 size-[3.778px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ef4f4.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ef4f4.svg" />
                               </div>
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left">
@@ -419,7 +419,7 @@ export default function BatonThumb() {
                           <div className="content-stretch flex gap-[3.306px] items-center px-[4.722px] py-[2.833px] relative shrink-0 w-full">
                             <div className="bg-[#e8ecff] content-stretch flex items-center justify-center relative rounded-[2.361px] shrink-0 size-[8.028px]">
                               <div className="relative shrink-0 size-[3.778px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ccc2d.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/ccc2d.svg" />
                               </div>
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left">
@@ -461,7 +461,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex flex-[1_0_0] gap-[1.889px] items-center min-w-px relative">
                               <div className="bg-[#e8ecff] content-stretch flex gap-[1.181px] items-center pl-[1.417px] pr-[1.889px] py-[0.708px] relative rounded-[1.417px] shrink-0">
                                 <div className="relative shrink-0 size-[3.069px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/02dd6.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/02dd6.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#3d5afe] text-[2.833px] text-left whitespace-nowrap">
                                   Open work
@@ -485,7 +485,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex flex-[1_0_0] gap-[1.889px] items-center min-w-px relative">
                               <div className="bg-[#fcefd6] content-stretch flex gap-[1.181px] items-center pl-[1.417px] pr-[1.889px] py-[0.708px] relative rounded-[1.417px] shrink-0">
                                 <div className="relative shrink-0 size-[3.069px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/57cd9.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/57cd9.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#8a5300] text-[2.833px] text-left whitespace-nowrap">
                                   Recurring
@@ -509,7 +509,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex flex-[1_0_0] gap-[1.889px] items-center min-w-px relative">
                               <div className="bg-[#fbe8f2] content-stretch flex gap-[1.181px] items-center pl-[1.417px] pr-[1.889px] py-[0.708px] relative rounded-[1.417px] shrink-0">
                                 <div className="relative shrink-0 size-[3.069px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b1741.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b1741.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#9b2c6f] text-[2.833px] text-left whitespace-nowrap">
                                   Relationship
@@ -533,7 +533,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex flex-[1_0_0] gap-[1.889px] items-center min-w-px relative">
                               <div className="bg-[#eeefec] content-stretch flex gap-[1.181px] items-center pl-[1.417px] pr-[1.889px] py-[0.708px] relative rounded-[1.417px] shrink-0">
                                 <div className="relative shrink-0 size-[3.069px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b019a.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/b019a.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#5c6066] text-[2.833px] text-left whitespace-nowrap">
                                   Access
@@ -557,7 +557,7 @@ export default function BatonThumb() {
                             <div className="content-stretch flex flex-[1_0_0] gap-[1.889px] items-center min-w-px relative">
                               <div className="bg-[#e2efe9] content-stretch flex gap-[1.181px] items-center pl-[1.417px] pr-[1.889px] py-[0.708px] relative rounded-[1.417px] shrink-0">
                                 <div className="relative shrink-0 size-[3.069px]">
-                                  <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/79088.svg" />
+                                   <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row3/79088.svg" />
                                 </div>
                                 <p className="[word-break:break-word] font-[family-name:var(--font-figtree)] font-medium leading-[normal] relative shrink-0 text-[#1d5c4a] text-[2.833px] text-left whitespace-nowrap">
                                   Know-how
@@ -599,7 +599,7 @@ export default function BatonThumb() {
                           </p>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/00a35.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/00a35.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -612,7 +612,7 @@ export default function BatonThumb() {
                           </div>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/346df.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/346df.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -625,7 +625,7 @@ export default function BatonThumb() {
                           </div>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/1487a.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/1487a.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -638,7 +638,7 @@ export default function BatonThumb() {
                           </div>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/8bda9.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/8bda9.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -651,7 +651,7 @@ export default function BatonThumb() {
                           </div>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/fd1c5.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/fd1c5.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
@@ -664,7 +664,7 @@ export default function BatonThumb() {
                           </div>
                           <div className="content-stretch flex gap-[2.361px] items-center relative shrink-0 w-full">
                             <div className="relative shrink-0 size-[7.083px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/bd136.png" width="7.083" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" height="7.083" src="/images/works/row3/bd136.png" width="7.083" />
                             </div>
                             <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[0.472px] items-start leading-[normal] min-w-px relative text-left whitespace-nowrap">
                               <p className="font-[family-name:var(--font-figtree)] font-semibold relative shrink-0 text-[#15171a] text-[3.069px]">
