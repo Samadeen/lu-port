@@ -11,10 +11,10 @@ export default function AlaweeThumb() {
                     </p>
                     <div className="content-stretch flex gap-[2.29px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[6.489px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/8cb2e.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/8cb2e.svg" />
                       </div>
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/469c4.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/469c4.svg" />
                       </div>
                     </div>
                   </div>
@@ -30,7 +30,7 @@ export default function AlaweeThumb() {
                       </div>
                       <div className="bg-[var(--white,white)] border-[0.382px] border-[var(--line,#eadcec)] border-solid content-stretch flex items-start overflow-clip p-[3.817px] relative rounded-[381.298px] shrink-0">
                         <div className="relative shrink-0 size-[7.634px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/73d89.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/73d89.svg" />
                         </div>
                       </div>
                     </div>
@@ -44,7 +44,7 @@ export default function AlaweeThumb() {
                       <div className="content-stretch flex gap-[3.817px] items-start overflow-clip relative shrink-0 w-full">
                         <div className="bg-[var(--white,white)] content-stretch flex flex-[1_0_0] gap-[3.053px] items-center justify-center min-w-px overflow-clip px-[7.634px] py-[4.58px] relative rounded-[6.107px]">
                           <div className="relative shrink-0 size-[6.87px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/839a8.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/839a8.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-bold font-bold leading-[8.397px] relative shrink-0 text-[6.107px] text-[color:var(--purple,#9407a0)] text-left whitespace-nowrap">
                             Add money
@@ -52,7 +52,7 @@ export default function AlaweeThumb() {
                         </div>
                         <div className="bg-[var(--plum,#442b46)] content-stretch flex flex-[1_0_0] gap-[3.053px] items-center justify-center min-w-px overflow-clip px-[7.634px] py-[4.58px] relative rounded-[6.107px]">
                           <div className="relative shrink-0 size-[6.87px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/ce110.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/ce110.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-bold font-bold leading-[8.397px] relative shrink-0 text-[6.107px] text-[color:var(--white,white)] text-left whitespace-nowrap">
                             Send now
@@ -63,7 +63,7 @@ export default function AlaweeThumb() {
                     <div className="bg-[var(--mint,#b9f2d8)] content-stretch flex gap-[3.817px] items-center overflow-clip p-[4.58px] relative rounded-[6.107px] shrink-0 w-full">
                       <div className="bg-[var(--green,#1e7b4f)] content-stretch flex items-start overflow-clip p-[1.908px] relative rounded-[381.298px] shrink-0">
                         <div className="relative shrink-0 size-[5.344px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/8f1aa.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/8f1aa.svg" />
                         </div>
                       </div>
                       <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-plus-jakarta)] font-medium font-medium leading-[6.87px] min-w-px relative text-[4.962px] text-[color:var(--ink,#2a1530)] text-left">
@@ -175,7 +175,7 @@ export default function AlaweeThumb() {
                         <div className="content-stretch flex flex-col gap-[2.29px] items-center overflow-clip relative shrink-0">
                           <div className="border-[0.382px] border-[var(--line,#eadcec)] border-solid content-stretch flex items-center justify-center overflow-clip relative rounded-[381.298px] shrink-0 size-[19.084px]">
                             <div className="relative shrink-0 size-[7.634px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/29246.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/29246.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-medium font-medium leading-[6.489px] relative shrink-0 text-[4.58px] text-[color:var(--muted,#6b5a70)] text-left whitespace-nowrap">
@@ -188,7 +188,7 @@ export default function AlaweeThumb() {
                   <div className="bg-[var(--white,white)] border-[var(--line,#eadcec)] border-solid border-t-[0.382px] content-stretch flex items-start justify-between overflow-clip pb-[11.45px] pt-[3.817px] px-[10.687px] relative shrink-0 w-full">
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0c9ab.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0c9ab.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-bold font-bold leading-[5.725px] relative shrink-0 text-[4.198px] text-[color:var(--purple,#9407a0)] text-left whitespace-nowrap">
                         Home
@@ -196,7 +196,7 @@ export default function AlaweeThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/659b9.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/659b9.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-medium font-medium leading-[5.725px] relative shrink-0 text-[4.198px] text-[color:var(--muted,#6b5a70)] text-left whitespace-nowrap">
                         Schedules
@@ -204,7 +204,7 @@ export default function AlaweeThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/1a293.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/1a293.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-medium font-medium leading-[5.725px] relative shrink-0 text-[4.198px] text-[color:var(--muted,#6b5a70)] text-left whitespace-nowrap">
                         Activity
@@ -212,7 +212,7 @@ export default function AlaweeThumb() {
                     </div>
                     <div className="content-stretch flex flex-col gap-[1.527px] items-center overflow-clip relative shrink-0">
                       <div className="relative shrink-0 size-[8.397px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/1c337.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/1c337.svg" />
                       </div>
                       <p className="[word-break:break-word] font-[family-name:var(--font-plus-jakarta)] font-medium font-medium leading-[5.725px] relative shrink-0 text-[4.198px] text-[color:var(--muted,#6b5a70)] text-left whitespace-nowrap">
                         Profile
