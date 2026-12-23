@@ -10,7 +10,7 @@ export default function CoverlineThumb() {
                       <div className="content-stretch flex items-center justify-between overflow-clip relative shrink-0 w-full">
                         <div className="content-stretch flex gap-[2.025px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[5.671px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/898dc.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/898dc.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[4.861px] relative shrink-0 text-[3.241px] text-[color:var(--text\/primary,#1a1918)] text-left tracking-[-0.0162px] whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Coverline
@@ -19,7 +19,7 @@ export default function CoverlineThumb() {
                         <div className="bg-[var(--bg\/panel,white)] border-[0.203px] border-[var(--border\/default,#e8e6e3)] border-solid overflow-clip relative rounded-[1.418px] shrink-0 size-[5.671px]">
                           <div className="absolute left-[0.61px] size-[4.051px] top-[0.61px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/36970.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/36970.svg" />
                             </div>
                           </div>
                         </div>
@@ -31,7 +31,7 @@ export default function CoverlineThumb() {
                           </p>
                           <div className="relative shrink-0 size-[2.836px]">
                             <div className="absolute left-0 size-[2.836px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/f7e45.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/f7e45.svg" />
                             </div>
                           </div>
                         </div>
@@ -42,7 +42,7 @@ export default function CoverlineThumb() {
                       <div className="bg-[var(--bg\/panel,white)] border-[0.203px] border-[var(--border\/default,#e8e6e3)] border-solid content-stretch flex gap-[1.62px] h-[7.292px] items-center justify-center px-[2.836px] relative rounded-[1.62px] shrink-0">
                         <div className="relative shrink-0 size-[4.051px]">
                           <div className="absolute left-0 size-[4.051px] top-0">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/7b38b.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/7b38b.svg" />
                           </div>
                         </div>
                         <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--text\/primary,#1a1918)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -56,7 +56,7 @@ export default function CoverlineThumb() {
                         <div className="bg-[var(--bg\/panel,white)] content-stretch drop-shadow-[0px_0.203px_0.203px_rgba(0,0,0,0.05)] flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/68a3d.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/68a3d.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/primary,#1a1918)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -66,7 +66,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/61db1.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/61db1.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -76,7 +76,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/0b5af.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/0b5af.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -86,7 +86,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/685b7.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/685b7.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -96,7 +96,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/61ad1.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/61ad1.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -109,7 +109,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/27494.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/27494.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -119,7 +119,7 @@ export default function CoverlineThumb() {
                         <div className="content-stretch flex gap-[2.431px] items-center px-[2.431px] py-[1.823px] relative rounded-[2.025px] shrink-0 w-[43.75px]">
                           <div className="relative shrink-0 size-[4.051px]">
                             <div className="absolute left-0 size-[4.051px] top-0">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/9754e.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/9754e.svg" />
                             </div>
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/secondary,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -130,7 +130,7 @@ export default function CoverlineThumb() {
                       <div className="bg-[var(--bg\/panel,white)] border-[0.203px] border-[var(--border\/default,#e8e6e3)] border-solid content-stretch flex flex-col gap-[1.215px] items-start overflow-clip px-[3.241px] py-[2.836px] relative rounded-[2.431px] shrink-0 w-full">
                         <div className="content-stretch flex gap-[1.62px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[1.62px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/c1bb2.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/c1bb2.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[4.051px] relative shrink-0 text-[2.836px] text-[color:var(--text\/primary,#1a1918)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Kano warehouse is behind
@@ -158,7 +158,7 @@ export default function CoverlineThumb() {
                           <div className="bg-[var(--action\/primary,#1a1918)] content-stretch flex gap-[1.62px] h-[7.292px] items-center justify-center px-[2.836px] relative rounded-[1.62px] shrink-0">
                             <div className="relative shrink-0 size-[4.051px]">
                               <div className="absolute left-0 size-[4.051px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/dbcaf.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/dbcaf.svg" />
                               </div>
                             </div>
                             <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--action\/on-primary,white)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -168,11 +168,11 @@ export default function CoverlineThumb() {
                           <div className="bg-[var(--bg\/panel,white)] border-[0.203px] border-[var(--border\/default,#e8e6e3)] border-solid overflow-clip relative rounded-[1.62px] shrink-0 size-[7.292px]">
                             <div className="absolute left-[1.42px] size-[4.051px] top-[1.42px]">
                               <div className="absolute left-0 size-[4.051px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/9e89e.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/9e89e.svg" />
                               </div>
                             </div>
                             <div className="absolute left-[3.85px] size-[1.418px] top-[1.42px]">
-                              <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/fa308.svg" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/fa308.svg" />
                             </div>
                           </div>
                           <div className="bg-[var(--bg\/panel,white)] border-[0.203px] border-[var(--border\/default,#e8e6e3)] border-solid content-stretch flex gap-[1.62px] items-center overflow-clip pl-[0.81px] pr-[2.025px] py-[0.81px] relative rounded-[2.025px] shrink-0">
@@ -186,7 +186,7 @@ export default function CoverlineThumb() {
                             </p>
                             <div className="relative shrink-0 size-[3.241px]">
                               <div className="absolute left-0 size-[3.241px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/b50d5.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/b50d5.svg" />
                               </div>
                             </div>
                           </div>
@@ -364,7 +364,7 @@ export default function CoverlineThumb() {
                                   </p>
                                   <div className="bg-[var(--status\/out-bg,#fbe8e6)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                     <div className="relative shrink-0 size-[1.215px]">
-                                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
+                                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
                                     </div>
                                     <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/out,#b8352a)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                       Stuck
@@ -387,7 +387,7 @@ export default function CoverlineThumb() {
                                   </p>
                                   <div className="bg-[var(--status\/out-bg,#fbe8e6)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                     <div className="relative shrink-0 size-[1.215px]">
-                                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
+                                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
                                     </div>
                                     <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/out,#b8352a)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                       Stuck
@@ -410,7 +410,7 @@ export default function CoverlineThumb() {
                                   </p>
                                   <div className="bg-[var(--status\/low-bg,#fcf0e1)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                     <div className="relative shrink-0 size-[1.215px]">
-                                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
+                                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
                                     </div>
                                     <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/low,#a85a0b)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                       Low cover
@@ -433,7 +433,7 @@ export default function CoverlineThumb() {
                                   </p>
                                   <div className="bg-[var(--status\/low-bg,#fcf0e1)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                     <div className="relative shrink-0 size-[1.215px]">
-                                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
+                                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
                                     </div>
                                     <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/low,#a85a0b)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                       Delayed
@@ -521,7 +521,7 @@ export default function CoverlineThumb() {
                               <div className="content-stretch flex h-[4.861px] items-center justify-end overflow-clip relative shrink-0 w-[19.444px]">
                                 <div className="bg-[var(--status\/low-bg,#fcf0e1)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/low,#a85a0b)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     Delayed
@@ -542,7 +542,7 @@ export default function CoverlineThumb() {
                               <div className="content-stretch flex h-[4.861px] items-center justify-end overflow-clip relative shrink-0 w-[19.444px]">
                                 <div className="bg-[var(--status\/low-bg,#fcf0e1)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/low,#a85a0b)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     Delayed
@@ -563,7 +563,7 @@ export default function CoverlineThumb() {
                               <div className="content-stretch flex h-[4.861px] items-center justify-end overflow-clip relative shrink-0 w-[19.444px]">
                                 <div className="bg-[var(--status\/neutral-bg,#f1f0ee)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/955c1.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/955c1.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/neutral,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     In transit
@@ -584,7 +584,7 @@ export default function CoverlineThumb() {
                               <div className="content-stretch flex h-[4.861px] items-center justify-end overflow-clip relative shrink-0 w-[19.444px]">
                                 <div className="bg-[var(--status\/neutral-bg,#f1f0ee)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/955c1.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/955c1.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/neutral,#6b6863)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     In transit
@@ -606,7 +606,7 @@ export default function CoverlineThumb() {
                                 </p>
                                 <div className="bg-[var(--status\/safe-bg,#e6f3ec)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/dcc2b.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/dcc2b.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/safe,#1e7a4c)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     Ready
@@ -624,7 +624,7 @@ export default function CoverlineThumb() {
                                 </p>
                                 <div className="bg-[var(--status\/low-bg,#fcf0e1)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/11795.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/low,#a85a0b)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     At risk
@@ -640,7 +640,7 @@ export default function CoverlineThumb() {
                                 </p>
                                 <div className="bg-[var(--status\/out-bg,#fbe8e6)] content-stretch flex gap-[1.215px] items-center pl-[1.62px] pr-[2.025px] py-[0.608px] relative rounded-[1.215px] shrink-0">
                                   <div className="relative shrink-0 size-[1.215px]">
-                                    <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
+                                     <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row2/277a8.svg" />
                                   </div>
                                   <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-medium font-medium leading-[3.646px] relative shrink-0 text-[2.633px] text-[color:var(--status\/out,#b8352a)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                     At risk
