@@ -8,7 +8,7 @@ export default function HaldenThumb() {
                   <div className="bg-[var(--white,white)] border-[var(--stone\/line,#e4e0d8)] border-b-[0.236px] border-solid content-stretch flex h-[19.833px] items-center overflow-clip px-[23.611px] relative shrink-0 w-full">
                     <div className="content-stretch flex flex-[1_0_0] h-[11.333px] items-center justify-between min-w-px overflow-clip relative">
                       <div className="relative shrink-0 size-[10.389px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/96a5a.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/96a5a.svg" />
                       </div>
                       <div className="[word-break:break-word] content-stretch flex font-[family-name:var(--font-instrument-sans)] font-medium font-medium gap-[8.5px] items-start leading-[normal] overflow-clip relative shrink-0 text-[3.542px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap">
                         <p className="relative shrink-0" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -32,8 +32,8 @@ export default function HaldenThumb() {
                     </div>
                   </div>
                   <div className="content-stretch flex flex-col gap-[8.5px] h-[174.722px] items-center justify-end overflow-clip pb-[8.736px] px-[23.611px] relative shrink-0 w-full">
-                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row4/5e10e.png" />
-                    <img alt="" className="absolute inset-0 max-w-none object-cover opacity-45 pointer-events-none size-full" src="/images/works/row4/5e10e.png" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row4/5e10e.png" />
+                     <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover opacity-45 pointer-events-none size-full" src="/images/works/row4/5e10e.png" />
                     <div className="[word-break:break-word] content-stretch flex flex-col gap-[4.722px] items-center overflow-clip relative shrink-0 text-[color:var(--white,white)]">
                       <p className="font-[family-name:var(--font-momo)] font-normal leading-[1.02] not-italic relative shrink-0 text-[18.889px] text-center w-[225.722px]">
                         Spaces chosen for how you will live in them.
@@ -164,7 +164,7 @@ export default function HaldenThumb() {
                       <div className="bg-[var(--white,white)] content-stretch flex flex-col h-[127.736px] items-start overflow-clip relative rounded-[4.25px] shrink-0 w-[93.815px]">
                         <div className="aspect-[400/300] content-stretch flex items-center justify-center overflow-clip relative shrink-0 w-full">
                           <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                            <img alt="" className="absolute h-[198.67%] left-[0.13%] max-w-none top-[-59.33%] w-full" src="/images/works/row4/bba54.png" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute h-[198.67%] left-[0.13%] max-w-none top-[-59.33%] w-full" src="/images/works/row4/bba54.png" />
                           </div>
                           <div className="absolute bg-[var(--ink\/900,#1e2b27)] content-stretch flex items-start left-[3.78px] overflow-clip px-[2.833px] py-[1.653px] rounded-[235.875px] top-[3.78px]">
                             <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[2.833px] text-[color:var(--white,white)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -192,7 +192,7 @@ export default function HaldenThumb() {
                           <div className="content-start flex flex-wrap gap-[1.8888888359069824px_1.889px] items-start overflow-clip relative shrink-0 w-full">
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Step-free
@@ -200,7 +200,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Garden
@@ -208,7 +208,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Pool
@@ -219,7 +219,7 @@ export default function HaldenThumb() {
                       </div>
                       <div className="bg-[var(--white,white)] content-stretch flex flex-col h-[127.736px] items-start overflow-clip relative rounded-[4.25px] shrink-0 w-[93.815px]">
                         <div className="aspect-[400/300] content-stretch flex items-center justify-center overflow-clip relative shrink-0 w-full">
-                          <img alt="" className="absolute inset-0 max-w-none object-bottom pointer-events-none size-full" src="/images/works/row4/1de2d.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-bottom pointer-events-none size-full" src="/images/works/row4/1de2d.png" />
                           <div className="absolute bg-[var(--ink\/900,#1e2b27)] content-stretch flex items-start left-[3.78px] overflow-clip px-[2.833px] py-[1.653px] rounded-[235.875px] top-[3.78px]">
                             <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[2.833px] text-[color:var(--white,white)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                               Residential
@@ -246,7 +246,7 @@ export default function HaldenThumb() {
                           <div className="content-start flex flex-wrap gap-[1.8888888359069824px_1.889px] items-start overflow-clip relative shrink-0 w-full">
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Step-free
@@ -254,7 +254,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Ground floor
@@ -262,7 +262,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Pool
@@ -273,7 +273,7 @@ export default function HaldenThumb() {
                       </div>
                       <div className="bg-[var(--white,white)] content-stretch flex flex-col h-[127.736px] items-start overflow-clip relative rounded-[4.25px] shrink-0 w-[93.815px]">
                         <div className="aspect-[400/300] content-stretch flex items-center justify-center overflow-clip relative shrink-0 w-full">
-                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row4/8b74e.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/images/works/row4/8b74e.png" />
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[2.833px] text-[color:var(--text\/muted,#5b6661)] text-center w-[61.389px]" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Photo: white villa, level terrace, lawn and pool
                           </p>
@@ -303,7 +303,7 @@ export default function HaldenThumb() {
                           <div className="content-start flex flex-wrap gap-[1.8888888359069824px_1.889px] items-start overflow-clip relative shrink-0 w-full">
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Step-free
@@ -311,7 +311,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Garden
@@ -319,7 +319,7 @@ export default function HaldenThumb() {
                             </div>
                             <div className="bg-[var(--stone\/100,#f4f2ee)] content-stretch flex gap-[1.417px] items-center px-[2.833px] py-[1.653px] relative rounded-[235.875px] shrink-0">
                               <div className="relative shrink-0 size-[3.306px]">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/91049.svg" />
                               </div>
                               <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                                 Pool
@@ -335,7 +335,7 @@ export default function HaldenThumb() {
                   </div>
                   <div className="content-stretch flex flex-col h-[179.444px] items-start justify-between overflow-clip pb-[17px] pt-[26.444px] px-[23.611px] relative shrink-0 w-[340px]">
                     <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                      <img alt="" className="absolute h-[126.33%] left-[0.02%] max-w-none top-[-6.07%] w-full" src="/images/works/row4/14530.png" />
+                       <img loading="lazy" decoding="async" alt="" className="absolute h-[126.33%] left-[0.02%] max-w-none top-[-6.07%] w-full" src="/images/works/row4/14530.png" />
                     </div>
                     <div className="absolute bg-[var(--overlay\/ink-55,rgba(30,43,39,0.55))] inset-[0_0_0.44px_0]" />
                     <div className="[word-break:break-word] content-stretch flex items-end justify-between overflow-clip relative shrink-0 text-left w-full">
@@ -357,7 +357,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--ink\/900,#1e2b27)] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/23d25.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/23d25.svg" />
                               </div>
                             </div>
                           </div>
@@ -374,7 +374,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--overlay\/white-14,rgba(255,255,255,0.14))] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/36150.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/36150.svg" />
                               </div>
                             </div>
                           </div>
@@ -391,7 +391,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--overlay\/white-14,rgba(255,255,255,0.14))] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/7823a.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/7823a.svg" />
                               </div>
                             </div>
                           </div>
@@ -408,7 +408,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--overlay\/white-14,rgba(255,255,255,0.14))] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/9d456.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/9d456.svg" />
                               </div>
                             </div>
                           </div>
@@ -425,7 +425,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--overlay\/white-14,rgba(255,255,255,0.14))] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/68836.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/68836.svg" />
                               </div>
                             </div>
                           </div>
@@ -442,7 +442,7 @@ export default function HaldenThumb() {
                           <div className="bg-[var(--overlay\/white-14,rgba(255,255,255,0.14))] content-stretch flex items-center justify-center overflow-clip relative rounded-[235.875px] shrink-0 size-[11.333px]">
                             <div className="relative shrink-0 size-[5.667px]">
                               <div className="absolute left-0 size-[5.667px] top-0">
-                                <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/ffaf9.svg" />
+                                 <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/ffaf9.svg" />
                               </div>
                             </div>
                           </div>
@@ -459,7 +459,7 @@ export default function HaldenThumb() {
                       <div className="content-stretch flex gap-[3.778px] items-center overflow-clip relative shrink-0 w-full">
                         <div className="border-[0.236px] border-[var(--overlay\/white-40,rgba(255,255,255,0.4))] border-solid content-stretch flex gap-[1.889px] items-center overflow-clip px-[3.306px] py-[1.889px] relative rounded-[235.875px] shrink-0">
                           <div className="relative shrink-0 size-[3.306px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/7afef.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/7afef.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.069px] text-[color:var(--white,white)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Pause slideshow
@@ -479,7 +479,7 @@ export default function HaldenThumb() {
                   </div>
                   <div className="bg-[var(--white,white)] content-stretch flex gap-[15.111px] items-center overflow-clip px-[23.611px] py-[24.556px] relative shrink-0 w-full">
                     <div className="content-stretch flex flex-[1_0_0] h-[110.972px] items-center justify-center min-w-px overflow-clip relative rounded-[4.722px]">
-                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[4.722px] size-full" src="/images/works/row4/f199b.png" />
+                       <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[4.722px] size-full" src="/images/works/row4/f199b.png" />
                     </div>
                     <div className="content-stretch flex flex-[1_0_0] flex-col gap-[5.194px] items-start min-w-px overflow-clip relative">
                       <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-bold font-bold leading-[1.4] relative shrink-0 text-[3.069px] text-[color:var(--brass\/700,#8a6a33)] text-left tracking-[0.4911px] uppercase whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
@@ -494,7 +494,7 @@ export default function HaldenThumb() {
                       <div className="content-start flex flex-wrap gap-[3.3055553436279297px_5.667px] items-start overflow-clip relative shrink-0 w-full">
                         <div className="content-stretch flex gap-[2.361px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[1.889px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.542px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Floor area
@@ -502,7 +502,7 @@ export default function HaldenThumb() {
                         </div>
                         <div className="content-stretch flex gap-[2.361px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[1.889px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.542px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Parking spaces
@@ -510,7 +510,7 @@ export default function HaldenThumb() {
                         </div>
                         <div className="content-stretch flex gap-[2.361px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[1.889px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.542px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Lift and step-free entry
@@ -518,7 +518,7 @@ export default function HaldenThumb() {
                         </div>
                         <div className="content-stretch flex gap-[2.361px] items-center overflow-clip relative shrink-0">
                           <div className="relative shrink-0 size-[1.889px]">
-                            <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
+                             <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/0eb58.svg" />
                           </div>
                           <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-semibold font-semibold leading-[normal] relative shrink-0 text-[3.542px] text-[color:var(--ink\/900,#1e2b27)] text-left whitespace-nowrap" style={{ fontVariationSettings: '"wdth" 100' }}>
                             Use type
@@ -603,7 +603,7 @@ export default function HaldenThumb() {
                     <div className="content-stretch flex gap-[7.556px] items-start overflow-clip relative shrink-0 w-full">
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2.833px] items-start min-w-px overflow-clip relative">
                         <div className="relative shrink-0 size-[13.222px]">
-                          <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/6ac6a.svg" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row4/6ac6a.svg" />
                         </div>
                         <p className="[word-break:break-word] font-[family-name:var(--font-instrument-sans)] font-normal font-normal leading-[1.5] min-w-full relative shrink-0 text-[3.306px] text-[color:var(--text\/on-dark-muted,#c9d2cd)] text-left w-[min-content]" style={{ fontVariationSettings: '"wdth" 100' }}>
                           Premium homes and commercial spaces, described honestly.
