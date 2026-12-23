@@ -7,7 +7,7 @@ export default function JumiaThumb() {
                 <div className="absolute bg-white content-stretch flex flex-col h-[300px] items-start left-[80px] overflow-clip rounded-[12px] shadow-[0px_10px_24px_0px_rgba(0,0,0,0.12)] top-[30px] w-[240px]">
                   <div className="content-stretch flex flex-col items-start overflow-clip pb-[9.846px] pt-[12.308px] px-[14.769px] relative shrink-0 w-full">
                     <div className="h-[12.343px] relative shrink-0 w-[70.769px]">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/62ab7.svg" />
+                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/62ab7.svg" />
                     </div>
                   </div>
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
@@ -27,27 +27,27 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip pt-[12.308px] px-[14.769px] relative shrink-0 w-full">
                     <div className="bg-[#282828] h-[99.077px] overflow-clip relative shrink-0 w-[210.462px]">
                       <div className="absolute left-[130.46px] size-[121.846px] top-[-49.23px]">
-                        <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/dd13d.svg" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/dd13d.svg" />
                       </div>
                       <div className="absolute flex items-center justify-center left-[11.08px] size-[68.579px] top-[17.12px]">
                         <div className="-rotate-7 flex-none">
                           <div className="bg-white overflow-clip relative rounded-[5.538px] shadow-[1.231px_3.077px_6.154px_0px_rgba(0,0,0,0.35)] size-[61.538px]">
                             <div className="absolute left-[2.46px] rounded-[3.692px] size-[56.615px] top-[2.46px]">
-                              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/3fb61.png" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/3fb61.png" />
                             </div>
                           </div>
                         </div>
                       </div>
                       <div className="absolute bg-white left-[74.46px] overflow-clip rounded-[5.538px] shadow-[1.231px_3.077px_6.154px_0px_rgba(0,0,0,0.35)] size-[61.538px] top-[17.23px]">
                         <div className="absolute left-[2.46px] rounded-[3.692px] size-[56.615px] top-[2.46px]">
-                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/f157a.png" />
+                           <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/f157a.png" />
                         </div>
                       </div>
                       <div className="absolute flex items-center justify-center left-[130.35px] size-[68.579px] top-[25.85px]">
                         <div className="flex-none rotate-7">
                           <div className="bg-white overflow-clip relative rounded-[5.538px] shadow-[1.231px_3.077px_6.154px_0px_rgba(0,0,0,0.35)] size-[61.538px]">
                             <div className="absolute left-[2.46px] rounded-[3.692px] size-[56.615px] top-[2.46px]">
-                              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/5b19c.png" />
+                               <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[3.692px] size-full" src="/images/works/row6/5b19c.png" />
                             </div>
                           </div>
                         </div>
@@ -87,7 +87,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[8.615px] items-start overflow-clip py-[11.077px] relative shrink-0 w-full">
                       <div className="relative rounded-[6.154px] shrink-0 size-[68.923px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/3fb61.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/3fb61.png" />
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[3.692px] items-start min-w-px overflow-clip relative">
                         <p className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-bold leading-[1.25] min-w-full not-italic relative shrink-0 text-[#282828] text-[9.846px] text-left w-[min-content]">
@@ -156,7 +156,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[8.615px] items-start overflow-clip py-[11.077px] relative shrink-0 w-full">
                       <div className="relative rounded-[6.154px] shrink-0 size-[68.923px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/dc7b7.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/dc7b7.png" />
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[3.692px] items-start min-w-px overflow-clip relative">
                         <p className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-bold leading-[1.25] min-w-full not-italic relative shrink-0 text-[#282828] text-[9.846px] text-left w-[min-content]">
@@ -217,7 +217,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[8.615px] items-start overflow-clip py-[11.077px] relative shrink-0 w-full">
                       <div className="relative rounded-[6.154px] shrink-0 size-[68.923px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/f157a.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/f157a.png" />
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[3.692px] items-start min-w-px overflow-clip relative">
                         <p className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-bold leading-[1.25] min-w-full not-italic relative shrink-0 text-[#282828] text-[9.846px] text-left w-[min-content]">
@@ -278,7 +278,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[8.615px] items-start overflow-clip py-[11.077px] relative shrink-0 w-full">
                       <div className="relative rounded-[6.154px] shrink-0 size-[68.923px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/5b19c.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/5b19c.png" />
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[3.692px] items-start min-w-px overflow-clip relative">
                         <p className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-bold leading-[1.25] min-w-full not-italic relative shrink-0 text-[#282828] text-[9.846px] text-left w-[min-content]">
@@ -345,7 +345,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col items-start overflow-clip px-[14.769px] relative shrink-0 w-full">
                     <div className="content-stretch flex gap-[8.615px] items-start overflow-clip py-[11.077px] relative shrink-0 w-full">
                       <div className="relative rounded-[6.154px] shrink-0 size-[68.923px]">
-                        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/3e6be.png" />
+                         <img loading="lazy" decoding="async" alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[6.154px] size-full" src="/images/works/row6/3e6be.png" />
                       </div>
                       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[3.692px] items-start min-w-px overflow-clip relative">
                         <p className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-bold leading-[1.25] min-w-full not-italic relative shrink-0 text-[#282828] text-[9.846px] text-left w-[min-content]">
@@ -412,7 +412,7 @@ export default function JumiaThumb() {
                   <div className="content-stretch flex flex-col gap-[8.615px] items-start overflow-clip pb-[17.231px] pt-[22.154px] px-[14.769px] relative shrink-0 w-full">
                     <div className="bg-[#e6e6e6] h-[0.615px] relative shrink-0 w-[210.462px]" />
                     <div className="h-[9.231px] relative shrink-0 w-[52.923px]">
-                      <img alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/5009f.svg" />
+                       <img loading="lazy" decoding="async" alt="" className="absolute block inset-0 max-w-none size-full" src="/images/works/row6/5009f.svg" />
                     </div>
                     <div className="[word-break:break-word] font-[family-name:var(--font-ubuntu)] font-normal leading-[0] min-w-full not-italic relative shrink-0 text-[#282828] text-[8.308px] text-left w-[min-content]">
                       <p className="leading-[1.7] mb-0">Need help with an order? Call 0201 888 3300</p>
