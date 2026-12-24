@@ -1,4 +1,8 @@
+import type { Metadata } from "next";
 import About from "@/src/modules/about";
+import { PAGE_SEO, pageMetadata } from "@/src/seo";
+
+export const metadata: Metadata = pageMetadata(PAGE_SEO.about);
 
 const AboutPage = () => {
   return (

@@ -1,8 +1,5 @@
-import WorkCard from "./work-card";
-import LemmeThumb from "./lemme-thumb";
-import NmaEmailsThumb from "./nma-emails-thumb";
-import ScaThumb from "./sca-thumb";
-import { WorksThumbStage } from "./works-preview";
+import { workPath } from "../content";
+import WorkCard, { WorkThumb } from "./work-card";
 
 export default function WorkRowSca() {
   return (
@@ -18,9 +15,10 @@ export default function WorkRowSca() {
           description="A website revamp for She Code Africa Lagos, built to show the community’s impact."
           action="Open the prototype →"
           preview={
-            <WorksThumbStage>
-              <ScaThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/sca-lagos.png"
+              alt="SCA Lagos website preview"
+            />
           }
         />
         <WorkCard
@@ -29,10 +27,12 @@ export default function WorkRowSca() {
           title="Nma Cleaning Co."
           description="Nine booking emails, coded to work in Gmail, Outlook and dark mode."
           action="See the emails →"
+          href={workPath("nma-emails")}
           preview={
-            <WorksThumbStage>
-              <NmaEmailsThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/nma-emails.png"
+              alt="Nma Cleaning Co. booking emails preview"
+            />
           }
         />
         <WorkCard
@@ -41,10 +41,12 @@ export default function WorkRowSca() {
           title="Lemme"
           description="A lifecycle email series where every email has a reason to exist."
           action="See the emails →"
+          href={workPath("lemme")}
           preview={
-            <WorksThumbStage>
-              <LemmeThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/lemme.png"
+              alt="Lemme welcome email preview"
+            />
           }
         />
       </div>

@@ -1,8 +1,5 @@
 import { workPath } from "../content";
-import WorkCard, { LadleThumb } from "./work-card";
-import CoverlineThumb from "./coverline-thumb";
-import GrazaThumb from "./graza-thumb";
-import { WorksThumbStage } from "./works-preview";
+import WorkCard, { LadleThumb, WorkThumb } from "./work-card";
 
 export default function WorkRowGraza() {
   return (
@@ -17,10 +14,12 @@ export default function WorkRowGraza() {
           title="Graza"
           description="Six emails, each built on one thing the reader does, from a staff badge to a scratch ticket."
           action="See the emails →"
+          href={workPath("graza")}
           preview={
-            <WorksThumbStage>
-              <GrazaThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/graza.png"
+              alt="Graza email series preview"
+            />
           }
         />
         <WorkCard
@@ -40,9 +39,10 @@ export default function WorkRowGraza() {
           action="Read the case study →"
           href={workPath("coverline")}
           preview={
-            <WorksThumbStage>
-              <CoverlineThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/coverline.png"
+              alt="Coverline warehouse overview preview"
+            />
           }
         />
       </div>

@@ -1,9 +1,5 @@
 import { workPath } from "../content";
-import WorkCard from "./work-card";
-import BatonThumb from "./baton-thumb";
-import DogearThumb from "./dogear-thumb";
-import NmaThumb from "./nma-thumb";
-import { WorksThumbStage } from "./works-preview";
+import WorkCard, { WorkThumb } from "./work-card";
 
 export default function WorkRowNma() {
   return (
@@ -20,9 +16,10 @@ export default function WorkRowNma() {
           action="Read the case study →"
           href={workPath("nma")}
           preview={
-            <WorksThumbStage>
-              <NmaThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/nma.png"
+              alt="Nma Cleaning Co. booking site preview"
+            />
           }
         />
         <WorkCard
@@ -31,10 +28,12 @@ export default function WorkRowNma() {
           title="Baton"
           description="When someone leaves, their knowledge shouldn’t. A handover tool for both sides."
           action="See the project →"
+          href={workPath("baton")}
           preview={
-            <WorksThumbStage>
-              <BatonThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/baton.png"
+              alt="Baton handover dashboard preview"
+            />
           }
         />
         <WorkCard
@@ -43,10 +42,12 @@ export default function WorkRowNma() {
           title="Dogear"
           description="A reading platform that pays indie authors, on iPhone, iPhone Duo and iPad."
           action="See the project →"
+          href={workPath("dogear")}
           preview={
-            <WorksThumbStage>
-              <DogearThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/dogear.png"
+              alt="Dogear reading app preview"
+            />
           }
         />
       </div>

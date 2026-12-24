@@ -1,10 +1,5 @@
-import {
-  CountersignPreview,
-  ReDuePreview,
-} from "@/src/modules/home/_components/selected-work/selected-work-previews";
 import { workPath } from "@/src/modules/works/content";
-import WorkCard, { SecondPostThumb } from "./work-card";
-import WorksPreview from "./works-preview";
+import WorkCard, { SecondPostThumb, WorkThumb } from "./work-card";
 
 export default function WorkRow() {
   return (
@@ -30,11 +25,11 @@ export default function WorkRow() {
           action="Read the case study →"
           href={workPath("redue")}
           preview={
-            <div className="absolute inset-0 bg-[#fbe3d3]">
-              <WorksPreview width={560} height={350}>
-                <ReDuePreview />
-              </WorksPreview>
-            </div>
+            <WorkThumb
+              src="/images/works/thumbs/redue.png"
+              alt="Re:Due invoice follow-up preview"
+              preload
+            />
           }
         />
         <WorkCard
@@ -45,13 +40,11 @@ export default function WorkRow() {
           action="Read the case study →"
           href={workPath("countersign")}
           preview={
-            <div className="absolute inset-0 bg-[#e9e1f7]">
-              <WorksPreview width={566.667} height={354.167}>
-                <div className="relative h-[354.167px] w-[566.667px]">
-                  <CountersignPreview />
-                </div>
-              </WorksPreview>
-            </div>
+            <WorkThumb
+              src="/images/works/thumbs/countersign.png"
+              alt="Countersign support queue preview"
+              preload
+            />
           }
         />
       </div>

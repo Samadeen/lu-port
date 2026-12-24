@@ -1,7 +1,5 @@
-import WorkCard, { SecondPostEmailsThumb } from "./work-card";
-import AramiThumb from "./arami-thumb";
-import JumiaThumb from "./jumia-thumb";
-import { WorksThumbStage } from "./works-preview";
+import { workPath } from "../content";
+import WorkCard, { SecondPostEmailsThumb, WorkThumb } from "./work-card";
 
 export default function WorkRowArami() {
   return (
@@ -16,10 +14,12 @@ export default function WorkRowArami() {
           title="Arami Essentials"
           description="Welcome, offer, refill reminder and a quiet sell for a skincare brand."
           action="See the emails →"
+          href={workPath("arami")}
           preview={
-            <WorksThumbStage>
-              <AramiThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/arami.png"
+              alt="Arami Essentials email preview"
+            />
           }
         />
         <WorkCard
@@ -28,6 +28,7 @@ export default function WorkRowArami() {
           title="Second Post"
           description="Ten return emails, from the code to the refund, quiet unless something changes."
           action="See the emails →"
+          href={workPath("second-post-emails")}
           preview={<SecondPostEmailsThumb />}
         />
         <WorkCard
@@ -36,10 +37,12 @@ export default function WorkRowArami() {
           title="Jumia Nigeria"
           description="Phones Week, price drop, cart reminder and order confirmed, designed phone first."
           action="See the emails →"
+          href={workPath("jumia")}
           preview={
-            <WorksThumbStage>
-              <JumiaThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/jumia.png"
+              alt="Jumia Nigeria Phones Week email preview"
+            />
           }
         />
       </div>

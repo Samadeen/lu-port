@@ -1,10 +1,10 @@
-import Link from "next/link";
-import Button from "@/src/components/button";
-import { ASSETS, CAL_CHAT_URL, NAV_LINKS, ROUTES } from "@/src/constants";
+import Link from 'next/link';
+import Button from '@/src/components/button';
+import { ASSETS, CAL_CHAT_URL, NAV_LINKS, ROUTES } from '@/src/constants';
 
 const Header = () => {
   return (
-    <header className="sticky top-0 z-40 w-full border border-[#8a847d] bg-[#f6f2ec]">
+    <header className="sticky top-0 z-40 w-full bg-[#f6f2ec]">
       <nav
         aria-label="Primary"
         className="flex flex-wrap items-center justify-between gap-4 px-6 py-5 md:flex-nowrap md:px-16"
@@ -30,14 +30,14 @@ const Header = () => {
             </Link>
           ))}
 
-          <div className="flex items-start gap-3 overflow-clip">
+          {/* <div className="flex items-start gap-3 overflow-clip">
             <Button href={ROUTES.resume} style="secondary">
               Résumé
             </Button>
             <Button href={CAL_CHAT_URL} className="w-[126px]" target="_self">
               Talk to me
             </Button>
-          </div>
+          </div> */}
         </div>
       </nav>
     </header>

@@ -104,9 +104,9 @@ const Hero = () => {
               href={CAL_CHAT_URL}
               style="secondary"
               showArrow
-              target="_self"
+              target="_blank"
             >
-              Let&apos;s talk
+              Book a call
             </Button>
           </div>
         </div>

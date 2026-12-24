@@ -1,20 +1,20 @@
-import Image from "next/image";
-import { ROUTES, workDetailPath } from "@/src/constants";
-import CardTapes from "./card-tapes";
-import PreviewStage from "./preview-stage";
+import Image from 'next/image';
+import { ROUTES, workDetailPath } from '@/src/constants';
+import CardTapes from './card-tapes';
+import PreviewStage from './preview-stage';
 import {
   CountersignPreview,
   GrazaPreview,
   ReDuePreview,
-} from "./selected-work-previews";
-import WorkCard from "./work-card";
+} from './selected-work-previews';
+import WorkCard from './work-card';
 
 export default function ProjectGrid() {
   return (
     <div className="relative mt-10 flex flex-col gap-10 lg:mt-[-47px] lg:gap-[96px]">
       <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-center lg:gap-[56px]">
         <WorkCard
-          href={workDetailPath("second-post")}
+          href={workDetailPath('second-post')}
           rotate="lg:rotate-[1.5deg]"
           height="lg:h-[572.362px]"
           radius="rounded-[28.966px]"
@@ -39,7 +39,7 @@ export default function ProjectGrid() {
           }
         />
         <WorkCard
-          href={workDetailPath("redue")}
+          href={workDetailPath('redue')}
           rotate="lg:-rotate-[1.5deg]"
           height="lg:h-[574.5px]"
           radius="rounded-[28px]"
@@ -59,7 +59,7 @@ export default function ProjectGrid() {
 
       <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-center lg:gap-[56px]">
         <WorkCard
-          href={workDetailPath("countersign")}
+          href={workDetailPath('countersign')}
           rotate="lg:-rotate-[1.5deg]"
           height="lg:min-h-[560px]"
           radius="rounded-[26.25px]"
@@ -78,7 +78,7 @@ export default function ProjectGrid() {
           }
         />
         <WorkCard
-          href={ROUTES.explorations}
+          href={workDetailPath('graza')}
           rotate="lg:rotate-[5.47deg]"
           height="lg:h-[574.5px]"
           radius="rounded-[28px]"

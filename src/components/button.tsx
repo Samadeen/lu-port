@@ -1,27 +1,32 @@
-import Link from "next/link";
-import type { ButtonAsButton, ButtonProps, ButtonSharedProps } from "@/src/types";
+import Link from 'next/link';
+import type {
+  ButtonAsButton,
+  ButtonProps,
+  ButtonSharedProps,
+} from '@/src/types';
 
 const baseClassName =
-  "btn-fill inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-4 text-base font-bold leading-none tracking-normal focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-0 focus-visible:outline-[#c2363c] disabled:pointer-events-none disabled:opacity-40";
+  'btn-fill inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-4 text-base font-bold leading-none tracking-normal focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-0 focus-visible:outline-[#c2363c] disabled:pointer-events-none disabled:opacity-40';
 
 const styleClassName = {
-  primary: "btn-fill-primary",
-  secondary: "btn-fill-secondary",
+  primary: 'btn-fill-primary',
+  secondary: 'btn-fill-secondary',
 } as const;
 
 function isExternalHref(href: string) {
-  return href.startsWith("http://") || href.startsWith("https://");
+  return href.startsWith('http://') || href.startsWith('https://');
 }
 
 export default function Button(props: ButtonProps) {
   const {
     children,
-    style = "primary",
+    style = 'primary',
     className,
     showArrow = false,
     ...rest
   } = props;
-  const classes = `${baseClassName} ${styleClassName[style]} ${className ?? ""}`.trim();
+  const classes =
+    `${baseClassName} ${styleClassName[style]} ${className ?? ''}`.trim();
   const content = (
     <>
       {children}
@@ -29,10 +34,9 @@ export default function Button(props: ButtonProps) {
     </>
   );
 
-  if ("href" in rest && rest.href) {
-    const { href, ...anchorProps } = rest;
-    const useAnchor =
-      isExternalHref(href) || Boolean(anchorProps.download);
+  if ('href' in rest && rest.href) {
+    const { href, target, ...anchorProps } = rest;
+    const useAnchor = isExternalHref(href) || Boolean(anchorProps.download);
 
     if (useAnchor) {
       return (
@@ -43,13 +47,13 @@ export default function Button(props: ButtonProps) {
     }
 
     return (
-      <Link href={href} className={classes} {...anchorProps}>
+      <Link target={target} href={href} className={classes} {...anchorProps}>
         {content}
       </Link>
     );
   }
 
-  const { type = "button", ...buttonProps } = rest as Omit<
+  const { type = 'button', ...buttonProps } = rest as Omit<
     ButtonAsButton,
     keyof ButtonSharedProps
   >;

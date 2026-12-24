@@ -1,9 +1,5 @@
 import { workPath } from "../content";
-import WorkCard from "./work-card";
-import AlaweeThumb from "./alawee-thumb";
-import EarlyLogisticsThumb from "./early-logistics-thumb";
-import HaldenThumb from "./halden-thumb";
-import { WorksThumbStage } from "./works-preview";
+import WorkCard, { WorkThumb } from "./work-card";
 
 export default function WorkRowAlawee() {
   return (
@@ -20,9 +16,10 @@ export default function WorkRowAlawee() {
           action="Read the redesign →"
           href={workPath("alawee")}
           preview={
-            <WorksThumbStage>
-              <AlaweeThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/alawee.png"
+              alt="Alawee allowance app preview"
+            />
           }
         />
         <WorkCard
@@ -31,10 +28,12 @@ export default function WorkRowAlawee() {
           title="Early Logistics"
           description="Send a package and share live tracking. Research from 2023, redesigned in 2026."
           action="Read the redesign →"
+          href={workPath("early-logistics")}
           preview={
-            <WorksThumbStage>
-              <EarlyLogisticsThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/early-logistics.png"
+              alt="Early Logistics delivery app preview"
+            />
           }
         />
         <WorkCard
@@ -45,9 +44,10 @@ export default function WorkRowAlawee() {
           action="See the designs →"
           href={workPath("halden-vale")}
           preview={
-            <WorksThumbStage>
-              <HaldenThumb />
-            </WorksThumbStage>
+            <WorkThumb
+              src="/images/works/thumbs/halden-vale.png"
+              alt="Halden and Vale real estate site preview"
+            />
           }
         />
       </div>

@@ -1,5 +1,10 @@
 import { notFound } from "next/navigation";
-import { getWorkEntry, getWorkSlugs } from "@/src/modules/works/content";
+import {
+  getWorkEntry,
+  getWorkSlugs,
+  workPath,
+} from "@/src/modules/works/content";
+import { pageMetadata } from "@/src/seo";
 
 export function generateStaticParams() {
   return getWorkSlugs().map((slug) => ({ slug }));
@@ -10,13 +15,14 @@ export async function generateMetadata(props: PageProps<"/works/[slug]">) {
   const entry = getWorkEntry(slug);
 
   if (!entry) {
-    return { title: "Work · nwa" };
+    return { title: "Work" };
   }
 
-  return {
-    title: `${entry.title} · nwa`,
-    description: `${entry.title} ${entry.kind.replace("-", " ")}`,
-  };
+  return pageMetadata({
+    title: entry.seoTitle ?? entry.title,
+    description: entry.description,
+    path: workPath(entry.slug),
+  });
 }
 
 export default async function WorkDetailPage(

@@ -78,7 +78,7 @@ export const NMA_EMAILS = {
   caption:
     "Request received and the receipt: two of nine emails across one booking, coded to display properly in Gmail and Outlook, in light and dark mode and with images turned off.",
   more: "See all nine emails",
-  moreHref: "/works",
+  moreHref: "/works/nma-emails",
 } as const;
 
 export const NMA_SUDSY = {

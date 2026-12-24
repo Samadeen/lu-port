@@ -64,39 +64,51 @@ export default function WorkCard({
   );
 }
 
-export function LadleThumb() {
+export function WorkThumb({
+  src,
+  alt,
+  preload,
+}: {
+  src: string;
+  alt: string;
+  preload?: boolean;
+}) {
   return (
     <Image
-      src="/images/works/row2/a23fd.png"
-      alt="Ladle cancel and pause flow preview"
+      src={src}
+      alt={alt}
       fill
       sizes="(max-width: 1023px) calc(100vw - 40px), 400px"
+      preload={preload}
       className="object-cover"
+    />
+  );
+}
+
+export function LadleThumb() {
+  return (
+    <WorkThumb
+      src="/images/works/row2/a23fd.png"
+      alt="Ladle cancel and pause flow preview"
     />
   );
 }
 
 export function SecondPostEmailsThumb() {
   return (
-    <Image
+    <WorkThumb
       src="/images/works/row6/16726.png"
       alt="Second Post return emails preview"
-      fill
-      sizes="(max-width: 1023px) calc(100vw - 40px), 400px"
-      className="object-cover"
     />
   );
 }
 
 export function SecondPostThumb({ preload }: { preload?: boolean }) {
   return (
-    <Image
+    <WorkThumb
       src="/images/works/row1/72a64.png"
       alt="Second Post returns portal preview"
-      fill
-      sizes="(max-width: 1023px) calc(100vw - 40px), 400px"
       preload={preload}
-      className="object-cover"
     />
   );
 }

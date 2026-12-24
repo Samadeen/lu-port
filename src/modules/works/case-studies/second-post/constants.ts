@@ -73,7 +73,7 @@ export const SECOND_POST_EMAILS = {
   caption:
     "Return started, and the drop-off receipt that doubles as proof of postage.",
   more: "See all ten emails",
-  moreHref: "/works",
+  moreHref: "/works/second-post-emails",
 } as const;
 
 export const SECOND_POST_COUNTER = {
