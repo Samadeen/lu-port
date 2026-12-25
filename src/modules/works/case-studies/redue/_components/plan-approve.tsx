@@ -1,12 +1,12 @@
-import Image from "next/image";
-import { REDUE_ASSETS, REDUE_PLAN_APPROVE } from "../constants";
+import Image from 'next/image';
+import { REDUE_ASSETS, REDUE_PLAN_APPROVE } from '../constants';
 import {
   caseBodyClassName,
   caseKickerClassName,
   caseTitleClassName,
   CaseSection,
   readingColumnClassName,
-} from "./section-shell";
+} from './section-shell';
 
 export default function ReduePlanApprove() {
   return (
@@ -22,7 +22,7 @@ export default function ReduePlanApprove() {
       </div>
 
       <figure className="flex w-full max-w-[1200px] flex-col items-center gap-4">
-        <div className="relative aspect-[1200/720] w-full overflow-hidden rounded-[20px]">
+        <div className="relative aspect-[1300/720] w-full overflow-hidden rounded-[20px]">
           <Image
             src={REDUE_ASSETS.planHandheld}
             alt="Hand holding a phone showing Re:Due editable reminder for Tolu"
