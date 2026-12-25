@@ -1,15 +1,12 @@
-import Image from "next/image";
-import {
-  COUNTERSIGN_ASSETS,
-  COUNTERSIGN_ON_THE_GO,
-} from "../constants";
+import Image from 'next/image';
+import { COUNTERSIGN_ASSETS, COUNTERSIGN_ON_THE_GO } from '../constants';
 import {
   caseBodyClassName,
   caseKickerClassName,
   caseTitleClassName,
   CaseSection,
   readingColumnClassName,
-} from "./section-shell";
+} from './section-shell';
 
 export default function CountersignOnTheGo() {
   return (
@@ -25,7 +22,7 @@ export default function CountersignOnTheGo() {
       </div>
 
       <figure className="flex w-full max-w-[1200px] flex-col items-center gap-4">
-        <div className="relative aspect-[1200/720] w-full overflow-hidden rounded-[20px]">
+        <div className="relative aspect-[1300/720] w-full overflow-hidden rounded-[20px]">
           <Image
             src={COUNTERSIGN_ASSETS.onTheGoHandheldMockup}
             alt="Hand holding a phone showing Countersign mobile sign-off for a high-risk refund"
