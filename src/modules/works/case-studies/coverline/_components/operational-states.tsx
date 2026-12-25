@@ -1,12 +1,12 @@
-import Image from "next/image";
-import { COVERLINE_ASSETS, COVERLINE_OPERATIONAL } from "../constants";
+import Image from 'next/image';
+import { COVERLINE_ASSETS, COVERLINE_OPERATIONAL } from '../constants';
 import {
   caseBodyClassName,
   caseKickerClassName,
   caseTitleClassName,
   CaseSection,
   readingColumnClassName,
-} from "./section-shell";
+} from './section-shell';
 
 export default function CoverlineOperationalStates() {
   return (
@@ -22,7 +22,7 @@ export default function CoverlineOperationalStates() {
       </div>
 
       <figure className="flex w-full max-w-[1200px] flex-col gap-4">
-        <div className="relative aspect-[1200/720] w-full overflow-hidden rounded-[20px]">
+        <div className="relative aspect-[2100/720] w-full overflow-hidden rounded-[20px]">
           <Image
             src={COVERLINE_ASSETS.operationalStatesMockup}
             alt="Coverline empty freshness review beside a loading freshness review"
