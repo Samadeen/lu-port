@@ -26,9 +26,9 @@ export function workDetailPath(slug: string) {
 }
 
 export const NAV_LINKS: readonly NavLink[] = [
+  { href: ROUTES.about, label: 'About' },
   { href: ROUTES.work, label: 'Work' },
   { href: ROUTES.explorations, label: 'Explorations' },
-  { href: ROUTES.about, label: 'About' },
 ];
 
 export const ASSETS = {
@@ -102,7 +102,7 @@ export const FOOTER_DECOR_MOTION = {
       x: [-1320, -780, -300, -64, 16, 0],
       y: [0, -10, -4, -58, -16, 0],
       rotate: [-8, -3, 10, 210, 360, 360],
-      ease: ["easeIn", "linear", "easeOut", "easeOut", "easeOut"],
+      ease: ['easeIn', 'linear', 'easeOut', 'easeOut', 'easeOut'],
     },
   },
 } as const;
@@ -112,7 +112,7 @@ export const SELECTED_WORK_TAPES: readonly SelectedWorkTape[] = [
   { x: 912, y: 210, aabbW: 124.447, aabbH: 58.206, w: 120, h: 34, rotate: -12 },
   {
     x: 248,
-    y: 887.889,
+    y: 853.889,
     aabbW: 122.897,
     aabbH: 46.357,
     w: 120,
@@ -120,12 +120,12 @@ export const SELECTED_WORK_TAPES: readonly SelectedWorkTape[] = [
     rotate: -6,
   },
   {
-    x: 921.657,
-    y: 883.544,
-    aabbW: 123.602,
-    aabbH: 79.048,
-    w: 127.5,
-    h: 22.75,
+    x: 913.057,
+    y: 862.784,
+    aabbW: 140.803,
+    aabbH: 96.577,
+    w: 140,
+    h: 36,
     rotate: -27.5,
   },
 ];
