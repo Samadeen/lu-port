@@ -1,15 +1,12 @@
-import Image from "next/image";
-import {
-  COVERLINE_ASSETS,
-  COVERLINE_CONFIRM,
-} from "../constants";
+import Image from 'next/image';
+import { COVERLINE_ASSETS, COVERLINE_CONFIRM } from '../constants';
 import {
   caseBodyClassName,
   caseKickerClassName,
   caseTitleClassName,
   CaseSection,
   readingColumnClassName,
-} from "./section-shell";
+} from './section-shell';
 
 export default function CoverlineConfirmWork() {
   return (
@@ -25,7 +22,7 @@ export default function CoverlineConfirmWork() {
       </div>
 
       <figure className="flex w-full max-w-[1200px] flex-col gap-4">
-        <div className="relative aspect-[1200/720] w-full overflow-hidden rounded-[20px]">
+        <div className="relative aspect-[1300/720] w-full overflow-hidden rounded-[20px]">
           <Image
             src={COVERLINE_ASSETS.confirmWorkMockup}
             alt="Coverline confirm-work screens on desktop and phone, showing a short count and reason"
