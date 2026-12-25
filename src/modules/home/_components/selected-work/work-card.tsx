@@ -1,11 +1,11 @@
-"use client";
+'use client';
 
-import Link from "next/link";
-import { useEffect, useRef, type PointerEvent } from "react";
-import { motion, useSpring } from "motion/react";
-import { prefersReducedMotion } from "@/src/animations";
-import { CARD_TILT } from "@/src/constants";
-import type { WorkCardProps } from "@/src/types";
+import Link from 'next/link';
+import { useEffect, useRef, type PointerEvent } from 'react';
+import { motion, useSpring } from 'motion/react';
+import { prefersReducedMotion } from '@/src/animations';
+import { CARD_TILT } from '@/src/constants';
+import type { WorkCardProps } from '@/src/types';
 
 export default function WorkCard({
   href,
@@ -58,18 +58,21 @@ export default function WorkCard({
       rotateY.set(0);
     }
 
-    window.addEventListener("pointermove", resetWhenPointerLeaves);
-    return () => window.removeEventListener("pointermove", resetWhenPointerLeaves);
+    window.addEventListener('pointermove', resetWhenPointerLeaves);
+    return () =>
+      window.removeEventListener('pointermove', resetWhenPointerLeaves);
   }, [rotateX, rotateY]);
 
   return (
-    <div className={`flex w-full items-center justify-center lg:w-auto ${rotate}`}>
+    <div
+      className={`flex w-full items-center justify-center lg:w-auto ${rotate}`}
+    >
       <div className="w-full max-w-[600px] [perspective:1000px] lg:w-[600px]">
         <motion.div
           ref={tiltRef}
           data-work-card-tilt
           className="origin-center"
-          style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
+          style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}
           onPointerMove={tiltTowardCursor}
           onPointerLeave={resetTilt}
           onPointerCancel={resetTilt}
