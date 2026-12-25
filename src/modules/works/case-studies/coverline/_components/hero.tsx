@@ -1,10 +1,10 @@
-import Image from "next/image";
-import { COVERLINE_ASSETS, COVERLINE_HERO } from "../constants";
+import Image from 'next/image';
+import { COVERLINE_ASSETS, COVERLINE_HERO } from '../constants';
 import {
   caseBodyClassName,
   caseKickerClassName,
   CaseSection,
-} from "./section-shell";
+} from './section-shell';
 
 export default function CoverlineHero() {
   return (
@@ -29,7 +29,7 @@ export default function CoverlineHero() {
       </div>
 
       <figure className="mt-8 w-full max-w-[1200px] lg:mt-8">
-        <div className="relative aspect-[1200/880] w-full overflow-hidden rounded-[20px]">
+        <div className="relative aspect-[1300/880] w-full overflow-hidden rounded-[20px]">
           <Image
             src={COVERLINE_ASSETS.heroMockup}
             alt="Coverline freshness review with route drawer for a malt-drink batch"
