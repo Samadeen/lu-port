@@ -38,7 +38,7 @@ const columns = [
 export default function ExplorationBoard() {
   return (
     <section className="bg-[#f6f2ec] px-5 pb-6 pt-6 lg:px-20 lg:pb-[75px] lg:pt-[75px]">
-      <div className="flex w-full max-w-[1279px] flex-col gap-6 lg:flex-row lg:items-start lg:gap-5">
+      <div className="mx-auto flex w-full max-w-[1440px] flex-col gap-6 lg:flex-row lg:items-start lg:gap-5">
         {columns.map((column, index) => (
           <div
             key={index}
