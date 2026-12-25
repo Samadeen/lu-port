@@ -1,4 +1,4 @@
-import type { KindWord } from "@/src/types";
+import type { KindWord } from '@/src/types';
 
 type KindWordCardProps = {
   item: KindWord;
@@ -14,7 +14,7 @@ export default function KindWordCard({ item, hidden }: KindWordCardProps) {
     >
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-4 top-[-18px] font-[family-name:var(--font-schibsted)] text-[120px] font-extrabold leading-none text-[#1a1714] lg:left-9 lg:top-[-30px] lg:w-[69px] lg:text-[180px]"
+        className="pointer-events-none absolute left-4 top-[-16px] font-[family-name:var(--font-schibsted)] text-[120px] font-extrabold leading-none text-[#1a1714] lg:left-9 lg:top-[-10px] lg:w-[69px] lg:text-[180px]"
       >
         “
       </p>
